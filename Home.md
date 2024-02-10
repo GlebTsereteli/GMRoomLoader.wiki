@@ -12,6 +12,6 @@
 - Keeping track of loaded elements to [fetch their IDs](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#getters) and/or [clean them up](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#cleanup) later.
 
 # Documentation
-* [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - The Main Interface.
+* [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - Main Interface.
 * [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) - Returned Data Handler.
 * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration).
