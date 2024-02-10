@@ -8,7 +8,7 @@
 3) That's it! Check out the [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup) page to load your first room!
 
 # Documentation
-* [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - main interface.
+* [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface) - main interface.
 * [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) - returned data handler.
 * [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums) - Origin and Flags variations.
 * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration) - behavior configuration.
