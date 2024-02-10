@@ -1,0 +1,50 @@
+[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)'s `.load()`, `.load_instances_layer()` and `.load_instances_depth()` methods come with optional **origin** and **flags** enum arguments.
+> Enums are located in the `RoomLoaderEnums` script.
+
+## `ROOMLOADER_ORIGIN`
+`ROOMLOADER_ORIGIN` dictates the origin to load the given room at. This follows GameMaker's sprite origin layout.
+
+#### Members
+- `TOP_LEFT`. Used by default via the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader-Docs/blob/main/README.md#config-macros) config macro.
+- `TOP_CENTER`.
+- `TOP_RIGHT`.
+- `MIDDLE_LEFT`.
+- `MIDDLE_CENTER`.
+- `MIDDLE_RIGHT`.
+- `BOTTOM_LEFT`.
+- `BOTTOM_CENTER`.
+- `BOTTOM_RIGHT`.
+#### Example
+```js
+// Loads the Spider boss fight centered in the room on the "Boss" layer:
+var _x = (room_width / 2);
+var _y = (room_height / 2);
+RoomLoader.load_instances_layer(rm_boss_spider, _x, _y, "Boss", ROOMLOADER_ORIGIN.MIDDLE_CENTER);
+```
+
+## `ROOMLOADER_FLAG`
+`ROOMLOADER_FLAG` holds bitwise flags used for filtering room elements when loading rooms. These can be used individually or combined together using the bitwise OR operator.
+
+#### Members
+| Name  | Description |
+| ------------- | ------------- |
+| `NONE` | Doesn't load anything. |
+| `INSTANCES` | Loads Instances from Instance layers. |
+| `TILEMAPS` | Loads Tilemaps from Tile layers. |
+| `SPRITES` | Loads Sprites from Asset layers. |
+| `PARTICLE_SYSTEMS` | Loads Particle Systems from Asset layers. |
+| `SEQUENCES` | Loads Sequences from Asset layers. |
+| `BACKGROUNDS` | Loads Backgrounds from Background layers. |
+| `CORE` | Includes `INSTANCES`, `SPRITES` and `TILEMAPS`. </br>Used by default via the [ROOMLOADER_DEFAULT_FLAGS](https://github.com/glebtsereteli/GMRoomLoader-Docs/blob/main/README.md#config-macros) config macro. |
+| `EXTENDED` | Includes `PARTICLE_SYSTEMS`, `SEQUENCES` and `BACKGROUNDS`. |
+| `ALL` | Includes `CORE` and `EXTENDED`. |
+
+#### Example
+```js
+// Load rm_chunk_easy_01's Tilemaps:
+RoomLoader.load(rm_chunk_easy_01, some_x, some_y, some_origin, ROOMLOADER_FLAG.TILEMAPS);
+
+// Load rm_chunk_hard_01's Instances, Sprites and Particle Systems: 
+var _flags = (ROOMLOADER_FLAG.INSTANCES | ROOM_LOADER_FLAG.TILEMAPS | ROOM_LOADER_FLAG.PARTICLE_SYSTEMS);
+RoomLoader.load(rm_chunk_hard_01, some_x, some_y, some_origin, _flags);
+```
