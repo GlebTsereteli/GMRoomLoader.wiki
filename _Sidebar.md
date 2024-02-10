@@ -4,8 +4,8 @@
 - [Documentation](https://github.com/glebtsereteli/GMRoomLoader/wiki#documentation)
   - [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
       - Data Handling
-      - Loading
       - Whitelist/Blacklist Layer Filtering
+      - Loading
   - [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler)
     - Getters
     - Cleanup
