@@ -10,5 +10,5 @@
 # Documentation
 * [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - main interface.
 * [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) - returned data handler.
-* [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums)
-* [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration).
+* [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums) - Origin and Flags variations.
+* [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration) - configure GMRoomLoader's behaviors.
