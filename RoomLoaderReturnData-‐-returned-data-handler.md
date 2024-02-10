@@ -1,2 +1,56 @@
+# `RoomLoaderReturnData` - returned data handler.
 An instance of the `RoomLoaderReturnData` constructor is returned by RoomLoader's .load() method. It stores all layers and elements created by RoomLoader, and handles element fetching and cleanup.
 > `RoomLoaderReturnData` is located in the `RoomLoaderMain` script.
+
+### Getters
+This section covers two ways to retrieve loaded element ids:
+1) Individual ID `.get_<element_type>(name)` getters using string names for lookup.
+     * Sprites, Particle Systems and Sequences use their unique in-room names.
+     * Tilemaps and Backgrounds use the name of the layer they're on.
+     * These are supported for all element types **except Instances** due to internal GameMaker limitations. Given instances are considered the most commonly used asset type and there could be up to thousands of        them in a room, storing a unique string ID for each instance is considered inefficient and is not currently supported.
+4) Type-based `.get<element_type>s()` getters that return an array of element IDs.
+> [!TIP]
+> Use Instance Creation Code to target specific loaded instances using your own custom logic.
+
+#### `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
+Returns an array of loaded instance IDs.
+
+#### Example
+```js
+// Gets an array of instances and targets a random one:
+var _instances = data.get_instances();
+var _target = script_execute_ext(choose, _instances);
+```
+
+#### `.get_tilemap(layer_name)` -> `Id.Tilemap` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+Returns the loaded tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to search for. |
+
+#### Example
+```js
+// Gets the tilemap on the "tiles_collision" layer to be used for collision:
+collision_tilemap = data.get_tilemap("tiles_collision");
+```
+
+#### `.get_tilemaps()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm)>
+Returns an array of loaded tilemap IDs.
+
+#### Example
+```js
+// Gets an array of tilemaps and targets a random one:
+var _tilemaps = data.tilemaps();
+var _target = script_execute_ext(choose, _tilemaps);
+```
+
+### Cleanup
+
+#### `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+Destroys all loaded layers and all their elements. After calling this method, the instance becomes practically useless and should be dereferenced to be picked up by the [Garbage Collector](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
+
+#### Example
+```js
+// Cleans up the RoomLoaderReturnData instance stored in the data variable:
+data.cleanup();
+```
