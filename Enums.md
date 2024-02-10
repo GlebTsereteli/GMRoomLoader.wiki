@@ -4,8 +4,8 @@
 > Enums are located in the `RoomLoaderEnums` script.
 
 ## Enums
-- ROOMLOADER_ORIGIN
-- ROOMLOADER_FLAG
+- [ROOMLOADER_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_origin)
+- [ROOMLOADER_FLAG](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag)
 
 ## `ROOMLOADER_ORIGIN`
 `ROOMLOADER_ORIGIN` dictates the origin to load the given room at. This follows GameMaker's sprite origin layout.
