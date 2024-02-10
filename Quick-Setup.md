@@ -7,7 +7,7 @@ RoomLoader.data_init(rm_chunk_easy_01);
 
 2) [Load](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-loading) the room and store the returned instance of [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) in a variable to clean up later.
 ```js
-room_data = RoomLoader.load(rm_chunk_easy_01, x, y);
+room_data = RoomLoader.load(rm_chunk_easy_01, some_x, some_y);
 ```
 3) (Optional) [Clean up](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#cleanup) the loaded room when needed.
 ```js
