@@ -4,6 +4,13 @@
 ## `ROOMLOADER_ORIGIN`
 `ROOMLOADER_ORIGIN` dictates the origin to load the given room at. This follows GameMaker's sprite origin layout.
 
+| Member | Description|
+| ------------- | ------------- |
+| `TOP_LEFT`  | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/597f7cbf-cfe7-440d-a1fc-c20b8cd3b95f) <br>Used by default via the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro. |
+| ``  |  |
+| ``  |  |
+
+
 #### Members
 - `TOP_LEFT`. Used by default via the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro.
 - `TOP_CENTER`.
@@ -35,7 +42,7 @@ RoomLoader.load_instances_layer(rm_boss_spider, _x, _y, "Boss", ROOMLOADER_ORIGI
 | `PARTICLE_SYSTEMS` | Loads Particle Systems from Asset layers. |
 | `SEQUENCES` | Loads Sequences from Asset layers. |
 | `BACKGROUNDS` | Loads Backgrounds from Background layers. |
-| `CORE` | Includes `INSTANCES`, `SPRITES` and `TILEMAPS`. </br>Used by default via the [ROOMLOADER_DEFAULT_FLAGS](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_FLAGS) config macro. |
+| `CORE` | Includes `INSTANCES`, `SPRITES` and `TILEMAPS`. <br>Used by default via the [ROOMLOADER_DEFAULT_FLAGS](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_FLAGS) config macro. |
 | `EXTENDED` | Includes `PARTICLE_SYSTEMS`, `SEQUENCES` and `BACKGROUNDS`. |
 | `ALL` | Includes `CORE` and `EXTENDED`. |
 
