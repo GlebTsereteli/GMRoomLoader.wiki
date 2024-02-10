@@ -1,11 +1,11 @@
 While GMRoomLoader provides various tools for handling room data, loading rooms and working with loaded elements, the following functions are all you need to get it working!
 
-1) [Initialize](https://github.com/glebtsereteli/GMRoomLoader-Docs?tab=readme-ov-file#initialization) the data for the room you'd like to load at the start of your game.
+1) [Initialize](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-initialization) the data for the room you'd like to load at the start of your game.
 ```js
 RoomLoader.data_init(rm_chunk_easy_01);
 ```
 
-2) [Load](https://github.com/glebtsereteli/GMRoomLoader-Docs?tab=readme-ov-file#loading) the room and store the returned instance of [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) in a variable to clean up later.
+2) [Load](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-loading) the room and store the returned instance of [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) in a variable to clean up later.
 ```js
 room_data = RoomLoader.load(rm_chunk_easy_01, x, y);
 ```
