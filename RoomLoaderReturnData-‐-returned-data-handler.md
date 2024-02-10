@@ -1,6 +1,6 @@
 # Description
 
-An instance of the `RoomLoaderReturnData` constructor is returned by RoomLoader's .load() method. It stores all layers and elements created by RoomLoader, and handles element fetching and cleanup.
+An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)'s [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata) method. It stores all layers and elements created by [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader), and handles element fetching and cleanup.
 > `RoomLoaderReturnData` is located in the `RoomLoaderMain` script.
 
 # Methods
