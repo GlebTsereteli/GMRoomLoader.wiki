@@ -21,5 +21,5 @@
 # Documentation
 * [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - main interface.
 * [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) - returned data handler.
-* [Enums]()
+* [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums)
 * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration).
