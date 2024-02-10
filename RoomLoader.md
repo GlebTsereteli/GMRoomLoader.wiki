@@ -4,11 +4,11 @@ It is a statically initialized constructor that acts as a "global namespace" of 
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
 # Methods
-- [Data Handling](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data-handling)
-    - [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#initialization)
-      - [.data_init(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_initroom----structroomloader)
-      - [.data_init_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_init_arrayrooms---structroomloader)
-      - [.data_init_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_init_prefixprefix---structroomloader)
+* [Data Handling](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data-handling)
+    * [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#initialization)
+        * [.data_init(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_initroom----structroomloader)
+        * [.data_init_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_init_arrayrooms---structroomloader)
+        * [.data_init_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_init_prefixprefix---structroomloader)
     
 - Whitelist/Blacklist Layer Filtering
 - Loading
