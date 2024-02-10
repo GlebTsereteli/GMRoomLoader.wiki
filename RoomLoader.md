@@ -3,16 +3,14 @@
 It is a statically initialized constructor that acts as a "global namespace" of sorts and is not designed to make instances of. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the constructor name.
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
-
 # Methods
-- Data Handling
-  - Initialization
-- Whitelist/Blacklist Layer Filtering
-- Loading
-  - .load()
-  - .load_instances_layer()
-  - .load_instances_depth()
-
+1) Data Handling
+    - Initialization
+2) Whitelist/Blacklist Layer Filtering
+3) Loading
+    - .load()
+    - .load_instances_layer()
+    - .load_instances_depth()
 
 # Data Handling
 
