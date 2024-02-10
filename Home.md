@@ -19,6 +19,7 @@
 3) That's it! Check out the [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup) page to get going.
 
 # Documentation
-* [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - Main Interface.
-* [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) - Returned Data Handler.
+* [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - main interface.
+* [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) - returned data handler.
+* [Enums]()
 * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration).
