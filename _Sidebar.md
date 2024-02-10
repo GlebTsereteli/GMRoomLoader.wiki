@@ -5,3 +5,4 @@
       * Loading
       * Whitelist/Blacklist Layer Filtering
   * [RoomLoaderReturnData - Returned Data Handler](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler)
+  * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration)
