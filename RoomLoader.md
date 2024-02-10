@@ -16,10 +16,10 @@ It is a statically initialized constructor that acts as a "global namespace" of 
         * [.data_remove_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_remove_prefixprefix---structroomloader)
         * [.data_clear()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_clear---structroomloader)
 - Whitelist/Blacklist Layer Filtering
-- Loading
-    - .load()
-    - .load_instances_layer()
-    - .load_instances_depth()
+- [Loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-loading)
+    - [.load(room, x, y, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)
+    - [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
+    - [.load_instances_depth(room, x, y, depth, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
 
 # ℹ️ Data Handling
 
