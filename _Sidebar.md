@@ -2,7 +2,7 @@
 - [Getting Started](https://github.com/glebtsereteli/GMRoomLoader/wiki#getting-started)
 - [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup)
 - [Documentation](https://github.com/glebtsereteli/GMRoomLoader/wiki#documentation)
-  - [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
+  - [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor)
   - [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler)
   - [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums)
   - [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration)
