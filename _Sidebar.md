@@ -11,3 +11,6 @@
     - Cleanup
   - [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration)
 - [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues)
+- [FAQ]() (coming soon)
+- [Coming from GMRoomPack]() (coming soon)
+
