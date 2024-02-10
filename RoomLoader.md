@@ -18,7 +18,7 @@ It is a statically initialized constructor that acts as a "global namespace" of 
 
 ## Initialization
 > [!IMPORTANT]
-> While GMRoomLoader is designed to be as performant as possible, this part will cost you the most performance, as it utilizes `room_get_info()` to fetch and process room data for future loading.
+> While GMRoomLoader is designed to be as performant as possible, this part will cost you the most, as it utilizes `room_get_info()` to fetch and process room data for future loading.
 > It's best to call these methods at the very start of your game or between levels, hidden behind a transition.
 
 ---
