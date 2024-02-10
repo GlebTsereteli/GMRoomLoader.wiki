@@ -15,11 +15,11 @@ It is a statically initialized constructor that acts as a "global namespace" of 
         * [.data_remove_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-remove_arrayrooms---structroomloader)
         * [.data_remove_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_remove_prefixprefix---structroomloader)
         * [.data_clear()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_clear---structroomloader)
-- [Loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-loading)
-    - [.load(room, x, y, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)
-    - [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
-    - [.load_instances_depth(room, x, y, depth, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
-- Whitelist/Blacklist Layer Filtering
+* [Loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-loading)
+    * [.load(room, x, y, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)
+    * [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
+    * [.load_instances_depth(room, x, y, depth, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
+- [Whitelist/Blacklist Layer Filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-whitelistblacklist-layer-filtering)
 
 # ℹ️ Data Handling
 
