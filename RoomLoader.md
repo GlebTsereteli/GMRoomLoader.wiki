@@ -1,4 +1,4 @@
-# Descriptoion
+# Description
 `RoomLoader` is GMRoomLoader's main interface. It handles data initialization, removal, layer filtering and, of course, room loading.
 
 It is a statically initialized constructor that acts as a "global namespace" of sorts and is not designed to make instances of. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the constructor name.
@@ -7,14 +7,14 @@ It is a statically initialized constructor that acts as a "global namespace" of 
 # Methods
 * [Data Handling](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data-handling)
     * [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#initialization)
-        * [.data_init(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_initroom----structroomloader)
-        * [.data_init_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_init_arrayrooms---structroomloader)
-        * [.data_init_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data_init_prefixprefix---structroomloader)
-    * Removal
-        * .data_remove(room, ...)
-        * .data_remove_array(rooms)
-        * .data_remove_prefix(prefix)
-        * .data_clear()
+        * [.data_init(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_initroom----structroomloader)
+        * [.data_init_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_init_arrayrooms---structroomloader)
+        * [.data_init_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_init_prefixprefix---structroomloader)
+    * [Removal](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-removal)
+        * [.data_remove(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_removeroom----structroomloader)
+        * [.data_remove_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-remove_arrayrooms---structroomloader)
+        * [.data_remove_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_remove_prefixprefix---structroomloader)
+        * [.data_clear()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_clear---structroomloader)
 - Whitelist/Blacklist Layer Filtering
 - Loading
     - .load()
@@ -104,7 +104,7 @@ RoomLoader.data_remove_array(_rooms);
 ```
 
 #### 🔶 `.data_remove_prefix(prefix)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
-Rmoves data for all (initialized) rooms starting with the given prefix.
+Removes data for all (initialized) rooms starting with the given prefix.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `prefix` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)  | The prefix to filter rooms with. |
