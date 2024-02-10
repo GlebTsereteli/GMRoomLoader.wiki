@@ -30,7 +30,7 @@ The following methods initialize the data for the given rooms to be loaded later
 > While GMRoomLoader is designed to be as performant as possible, this part will cost you the most, as it utilizes `room_get_info()` to fetch and process room data for future loading.
 > It's best to call these methods _at the very start of your game_, or if you're working with large volumes and need to load/unload data throughout the game - _between levels, hidden behind a transition/loading screen_.
 
-#### 🔶 `.data_init(room, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.data_init(room, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Initializes data for all given rooms.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -46,7 +46,7 @@ RoomLoader.data_init(rm_level_castle);
 RoomLoader.data_init(rm_level_forest, rm_level_cliffs);
 ```
 
-#### 🔶 `.data_init_array(rooms)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.data_init_array(rooms)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Initializes data for all rooms in the given array.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -59,7 +59,7 @@ var _rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
 RoomLoader.data_init_array(_rooms);
 ```
 
-#### 🔶 `.data_init_prefix(prefix)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.data_init_prefix(prefix)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Initializes data for all rooms starting with the given prefix.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -76,7 +76,7 @@ RoomLoader.data_init_prefix("rm_level_");
 ## 📍 Removal
 Even though the packaged room data doesn't take _too much_ space, you still might want to unload it for rooms that are no longer needed. The following methods follow the [initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#initialization) structure and remove packaged data from `RoomLoader`'s internal data pool.
 
-#### 🔶 `.data_remove(room, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.data_remove(room, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Removes data for all (initialized) given rooms.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -92,7 +92,7 @@ RoomLoader.data_remove(rm_level_castle);
 RoomLoader.data_remove(rm_level_forest, rm_level_cliffs);
 ```
 
-#### 🔶 `.remove_array(rooms)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.remove_array(rooms)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Removes data for all (initialized) rooms in the given array.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -105,7 +105,7 @@ var _rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
 RoomLoader.data_remove_array(_rooms);
 ```
 
-#### 🔶 `.data_remove_prefix(prefix)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.data_remove_prefix(prefix)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Removes data for all (initialized) rooms starting with the given prefix.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -117,7 +117,7 @@ Removes data for all (initialized) rooms starting with the given prefix.
 RoomLoader.data_remove_prefix("rm_level_");
 ```
 
-#### 🔶 `.data_clear()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.data_clear()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Removes all initialized room data.
 
 #### Example
@@ -127,15 +127,15 @@ RoomLoader.data_clear();
 
 ---
 
-## Whitelist/Blacklist Layer Filtering
-In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader_flag), GMRoomLoader supports layer-based filtering via whitelisting/blacklisting.
+## ℹ️ Whitelist/Blacklist Layer Filtering
+In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag), GMRoomLoader supports layer-based filtering via whitelisting/blacklisting.
 * Whitelisting will only load the specified layers.
 * Blacklisting excludes the specified layers from loading.
 * Both filters have their own sets of methods and can be active either on their own or together.
-* Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata) method.
+* Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata) method.
 
 ### Whitelist Methods
-#### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Whitelists all given layer names.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -151,7 +151,7 @@ RoomLoader.layer_whitelist_add("buildings");
 RoomLoader.layer_whitelist_add("trees", "rocks");
 ```
 
-#### 🔶 `.layer_whitelist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.layer_whitelist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Resets the whitelist by removing previously set layer names.
 
 #### Example
@@ -162,7 +162,7 @@ RoomLoader.layer_whitelist_reset();
 
 ### Blacklist Methods
 
-#### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Adds all given layers to the Blacklist filter.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -178,7 +178,7 @@ RoomLoader.layer_blacklist_set("buildings");
 RoomLoader.layer_blacklist_set("trees", "rocks");
 ```
 
-#### 🔶 `.layer_blacklist_remove(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.layer_blacklist_remove(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Blacklists all given layer names for future loading.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -190,7 +190,7 @@ Blacklists all given layer names for future loading.
 
 ```
 
-#### 🔶 `.layer_blacklist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
+#### 🔶 `.layer_blacklist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Resets the Blacklist by removing previously set layer names.
 
 #### Example
