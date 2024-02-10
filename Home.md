@@ -10,3 +10,8 @@
 - Element type filtering using [bitwise blags](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader_flag).
 - Layer filtering using Whitelisting/Blacklisting.
 - Keeping track of loaded elements to [fetch their IDs](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#getters) and/or [clean them up](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#cleanup) later.
+
+# Documentation
+* RoomLoader - The Main Interface
+* RoomLoaderReturnData - Returned Data Handler
+* Configuration
