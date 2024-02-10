@@ -1,4 +1,3 @@
-# Quick Setup
 #### 1) [Initialize](https://github.com/glebtsereteli/GMRoomLoader-Docs?tab=readme-ov-file#initialization) the data for the room you'd like to load at the start of your game.
 ```js
 RoomLoader.data_init(rm_chunk_easy_01);
