@@ -3,6 +3,15 @@
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
 ## Methods
+- Data Handling
+  - Initialization
+- Whitelist/Blacklist Layer Filtering
+- Loading
+  - .load()
+  - .load_instances_layer()
+  - .load_instances_depth()
+
+
 
 ### Initialization
 
