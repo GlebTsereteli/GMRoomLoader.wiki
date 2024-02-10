@@ -9,6 +9,8 @@
 | `TOP_LEFT`  | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/597f7cbf-cfe7-440d-a1fc-c20b8cd3b95f) <br>Used by default via the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro. |
 | ``  |  |
 | ``  |  |
+| ``  |  |
+| ``  |  |
 
 
 #### Members
