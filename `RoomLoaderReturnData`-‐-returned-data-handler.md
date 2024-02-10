@@ -1,4 +1,3 @@
-# `RoomLoaderReturnData` - returned data handler.
 An instance of the `RoomLoaderReturnData` constructor is returned by RoomLoader's .load() method. It stores all layers and elements created by RoomLoader, and handles element fetching and cleanup.
 > `RoomLoaderReturnData` is located in the `RoomLoaderMain` script.
 
