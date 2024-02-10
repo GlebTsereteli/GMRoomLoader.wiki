@@ -1,5 +1,6 @@
-* `RoomLoader` holds processed room data and handles room loading.
-* It's a statically initialized constructor that acts as a "global namespace" of sorts and is not designed to make instances of. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the constructor name.
+`RoomLoader` holds processed room data and handles room loading.
+
+It is a statically initialized constructor that acts as a "global namespace" of sorts and is not designed to make instances of. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the constructor name.
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
 ## Methods
