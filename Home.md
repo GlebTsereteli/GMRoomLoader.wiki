@@ -11,6 +11,13 @@
 - Layer filtering using Whitelisting/Blacklisting.
 - Keeping track of loaded elements to [fetch their IDs](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#getters) and/or [clean them up](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#cleanup) later.
 
+# Getting Started
+1) Download the latest .yymps package from the [Releases](https://github.com/glebtsereteli/GMRoomLoader/releases) page.
+2) Import the package into your project.
+   * Drag'n'drop the `GMRoomLoader.yymps` file into the project.
+   * Import it manually via _Tools -> Import Local Package -> Locate `GMRoomLoader.yymps` in Explorer, Open -> Add All -> Import._
+3) That's it! Check out the [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup) to get going.
+
 # Documentation
 * [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - Main Interface.
 * [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) - Returned Data Handler.
