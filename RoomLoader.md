@@ -198,14 +198,14 @@ instances = RoomLoader.load_instances_depth(rm_level_castle, room_width, 0, 250,
 
 ---
 
-## ℹ️ Whitelist/Blacklist Layer Filtering
+# ℹ️ Whitelist/Blacklist Layer Filtering
 In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag), GMRoomLoader supports layer-based filtering via whitelisting/blacklisting.
 * Whitelisting will only load the specified layers.
 * Blacklisting excludes the specified layers from loading.
 * Both filters have their own sets of methods and can be active either on their own or together.
 * Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata) method.
 
-### Whitelist Methods
+## Whitelist Methods
 #### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Whitelists all given layer names.
 | Argument | Type | Description |
@@ -231,7 +231,7 @@ Resets the whitelist by removing previously set layer names.
 RoomLoader.layer_whitelist_reset();
 ```
 
-### Blacklist Methods
+## Blacklist Methods
 
 #### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Adds all given layers to the Blacklist filter.
