@@ -15,11 +15,11 @@ It is a statically initialized constructor that acts as a "global namespace" of 
         * [.data_remove_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-remove_arrayrooms---structroomloader)
         * [.data_remove_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_remove_prefixprefix---structroomloader)
         * [.data_clear()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_clear---structroomloader)
-- Whitelist/Blacklist Layer Filtering
 - [Loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-loading)
     - [.load(room, x, y, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)
     - [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
     - [.load_instances_depth(room, x, y, depth, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
+- Whitelist/Blacklist Layer Filtering
 
 # ℹ️ Data Handling
 
@@ -127,80 +127,6 @@ RoomLoader.data_clear();
 
 ---
 
-## ℹ️ Whitelist/Blacklist Layer Filtering
-In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag), GMRoomLoader supports layer-based filtering via whitelisting/blacklisting.
-* Whitelisting will only load the specified layers.
-* Blacklisting excludes the specified layers from loading.
-* Both filters have their own sets of methods and can be active either on their own or together.
-* Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata) method.
-
-### Whitelist Methods
-#### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Whitelists all given layer names.
-| Argument | Type | Description |
-| ------------- | ------------- | ------------- |
-| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to whitelist. |
-| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
-
-#### Example
-```js
-// Whitelists the "buildings" layer name:
-RoomLoader.layer_whitelist_add("buildings");
-
-// Whitelists the "trees" and "rocks" layer names:
-RoomLoader.layer_whitelist_add("trees", "rocks");
-```
-
-#### 🔶 `.layer_whitelist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Resets the whitelist by removing previously set layer names.
-
-#### Example
-```js
-// Resets the whitelist:
-RoomLoader.layer_whitelist_reset();
-```
-
-### Blacklist Methods
-
-#### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Adds all given layers to the Blacklist filter.
-| Argument | Type | Description |
-| ------------- | ------------- | ------------- |
-| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to blacklist. |
-| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
-
-#### Example
-```js
-// Blacklists the "buildings" layer name:
-RoomLoader.layer_blacklist_set("buildings");
-
-// Blacklists the "trees" and "rocks" layer names:
-RoomLoader.layer_blacklist_set("trees", "rocks");
-```
-
-#### 🔶 `.layer_blacklist_remove(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Blacklists all given layer names for future loading.
-| Argument | Type | Description |
-| ------------- | ------------- | ------------- |
-| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to blacklist. |
-| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
-
-#### Example
-```js
-
-```
-
-#### 🔶 `.layer_blacklist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Resets the Blacklist by removing previously set layer names.
-
-#### Example
-```js
-// Resets the Blacklist:
-RoomLoader.layer_blacklist_reset();
-```
-
----
-
 # ℹ️ Loading
 The following methods handle the loading of rooms for which the data has been previously initialized.
 
@@ -272,3 +198,74 @@ instances = RoomLoader.load_instances_depth(rm_level_castle, room_width, 0, 250,
 
 ---
 
+## ℹ️ Whitelist/Blacklist Layer Filtering
+In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag), GMRoomLoader supports layer-based filtering via whitelisting/blacklisting.
+* Whitelisting will only load the specified layers.
+* Blacklisting excludes the specified layers from loading.
+* Both filters have their own sets of methods and can be active either on their own or together.
+* Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata) method.
+
+### Whitelist Methods
+#### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
+Whitelists all given layer names.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to whitelist. |
+| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
+
+#### Example
+```js
+// Whitelists the "buildings" layer name:
+RoomLoader.layer_whitelist_add("buildings");
+
+// Whitelists the "trees" and "rocks" layer names:
+RoomLoader.layer_whitelist_add("trees", "rocks");
+```
+
+#### 🔶 `.layer_whitelist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
+Resets the whitelist by removing previously set layer names.
+
+#### Example
+```js
+// Resets the whitelist:
+RoomLoader.layer_whitelist_reset();
+```
+
+### Blacklist Methods
+
+#### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
+Adds all given layers to the Blacklist filter.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to blacklist. |
+| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
+
+#### Example
+```js
+// Blacklists the "buildings" layer name:
+RoomLoader.layer_blacklist_set("buildings");
+
+// Blacklists the "trees" and "rocks" layer names:
+RoomLoader.layer_blacklist_set("trees", "rocks");
+```
+
+#### 🔶 `.layer_blacklist_remove(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
+Blacklists all given layer names for future loading.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to blacklist. |
+| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
+
+#### Example
+```js
+
+```
+
+#### 🔶 `.layer_blacklist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
+Resets the Blacklist by removing previously set layer names.
+
+#### Example
+```js
+// Resets the Blacklist:
+RoomLoader.layer_blacklist_reset();
+```
