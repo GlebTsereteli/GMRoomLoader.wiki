@@ -1,5 +1,7 @@
 * [Home](https://github.com/glebtsereteli/GMRoomLoader/wiki)
-* Documentation
+* [Getting Started](https://github.com/glebtsereteli/GMRoomLoader/wiki#getting-started)
+* [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup)
+* [Documentation](https://github.com/glebtsereteli/GMRoomLoader/wiki#documentation)
   * [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader) - Main Interface
       * Data Handling
       * Loading
