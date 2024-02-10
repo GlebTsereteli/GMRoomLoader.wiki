@@ -6,7 +6,7 @@ It is a statically initialized constructor that acts as a "global namespace" of 
 
 # Methods
 * [Data Handling](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#data-handling)
-    * [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#initialization)
+    * [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-initialization)
         * [.data_init(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_initroom----structroomloader)
         * [.data_init_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_init_arrayrooms---structroomloader)
         * [.data_init_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-data_init_prefixprefix---structroomloader)
