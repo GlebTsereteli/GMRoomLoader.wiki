@@ -1,4 +1,4 @@
-- Home
+- [Home](https://github.com/glebtsereteli/GMRoomLoader/wiki)
 - Documentation
     - RoomLoader
     - RoomLoaderReturnData
