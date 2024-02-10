@@ -9,6 +9,6 @@
 
 # Documentation
 * [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface) - main interface.
-* [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler) - returned data handler.
+* [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) - returned data handler.
 * [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums) - Origin and Flags variations.
 * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration) - behavior configuration.
