@@ -1,0 +1,12 @@
+The following config macros can be used to customize various `RoomLoader` behaviors.
+
+| Macro | Type | Default Value | Description |
+| ------------- | ------------- | ------------- | ------------- |
+| `ROOMLOADER_LAYER_PREFIX` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | `"__roomloader__"`  | String prefix added to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)-created layers. |
+| `ROOMLOADER_DEFAULT_ORIGIN` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is) | `ROOMLOADER_ORIGIN.TOP_LEFT` | Default origin used by [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)'s [load methods](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#loading). |
+| `ROOMLOADER_DEFAULT_FLAGS` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is) | `ROOMLOADER_FLAG.CORE` | Default flags used by [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)'s [load methods](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#loading). |
+| `ROOMLOADER_PAUSE_SEQUENCES` | [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm) | `false` | Whether to pause loaded sequences (`true`) or not (`false`). |
+| `ROOMLOADER_PARTICLE_STEPS`  | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Real%20numbers%20are) | `0` | Steps to progress loaded particle systems by. </br>**NOTE:** this will affect loading performance. |
+| `ROOMLOADER_ROOM_RUN_CREATION_CODE` | [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm) | `true` | Whether to run the loaded room's Creation Code (`true`) or not (`false`). |
+
+> Config Macros are located in the `RoomLoaderConfig` script.
