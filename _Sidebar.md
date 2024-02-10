@@ -9,6 +9,9 @@
   - [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData-%E2%80%90-returned-data-handler)
     - Getters
     - Cleanup
+  - [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums)
+    - Origin
+    - Flags
   - [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration)
 - [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues)
 - [FAQ]() (coming soon)
