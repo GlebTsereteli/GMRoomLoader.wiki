@@ -3,7 +3,8 @@
 It is a statically initialized constructor that acts as a "global namespace" of sorts and is not designed to make instances of. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the constructor name.
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
-## Methods
+
+# Methods
 - Data Handling
   - Initialization
 - Whitelist/Blacklist Layer Filtering
@@ -13,12 +14,14 @@ It is a statically initialized constructor that acts as a "global namespace" of 
   - .load_instances_depth()
 
 
+# Data Handling
 
-### Initialization
-
+## Initialization
 > [!IMPORTANT]
 > While GMRoomLoader is designed to be as performant as possible, this part will cost you the most performance, as it utilizes `room_get_info()` to fetch and process room data for future loading.
 > It's best to call these methods at the very start of your game or between levels, hidden behind a transition.
+
+---
 
 #### `.data_init(room, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
 Initializes data for all given rooms.
@@ -36,6 +39,8 @@ RoomLoader.data_init(rm_level_castle);
 RoomLoader.data_init(rm_level_forest, rm_level_cliffs);
 ```
 
+---
+
 #### `.data_init_array(rooms)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
 Initializes data for all rooms in the given array.
 | Argument | Type | Description |
@@ -48,6 +53,8 @@ Initializes data for all rooms in the given array.
 var _rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
 RoomLoader.data_init_array(_rooms);
 ```
+
+---
 
 #### `.data_init_prefix(prefix)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader-Docs/tree/main?tab=readme-ov-file#roomloader---the-main-interface)
 Initializes data for all rooms starting with the given prefix.
