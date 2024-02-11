@@ -1,4 +1,4 @@
-### My rooms have instances with Variable Definitions and Creation Code. Does GMRoomLoader support those?
+### ⚪ My rooms have instances with Variable Definitions and Creation Code. Does GMRoomLoader support those?
 It does! [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm) provides both as scripts and GMRoomLoader calls them when creating instances.
 
 ❗ Though keep in mind - GMRoomLoader's instance execution order differs from what you're used to in GameMaker. Please note the difference shown in the table below and structure your instances accordingly.
