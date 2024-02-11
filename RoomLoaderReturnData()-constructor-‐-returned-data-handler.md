@@ -11,7 +11,7 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
     - .cleanup()
 
 # ℹ️ Getters
-This section covers two ways to retrieve loaded element ids:
+This section covers two ways to retrieve loaded element IDs:
 1) Individual ID `.get_<element_type>(name)` getters using string names for lookup.
      * Sprites, Particle Systems and Sequences use their unique in-room names.
      * Tilemaps and Backgrounds use the name of the layer they're on.
