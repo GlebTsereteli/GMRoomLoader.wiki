@@ -2,7 +2,7 @@
 It does! [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm) provides both as scripts and GMRoomLoader calls them when creating instances.
 
 ❗ Though keep in mind - GMRoomLoader's instance execution order differs from what you're used to in GameMaker. Please note the difference shown in the table below and structure your instances accordingly.
-| Index  | GameMaker Default | GMRoomLoader | 
+| Order | GameMaker Default | GMRoomLoader | 
 | --- | --- | --- |
 | 1  | Variable Definitions | Room-defined parameters:<br>`image_xscale` `image_yscale` `image_angle`<br>`image_blend`<br>`image_index` `image_speed` |
 | 2  | Optional Variables Struct | Create event |
