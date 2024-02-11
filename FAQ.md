@@ -9,4 +9,3 @@ Though GMRoomLoader's instance execution order differs from what you're used to 
 | 3  | Create event | Variable Definitions |
 | 4  | Creation Code | Creation Code |
 
----
