@@ -1,5 +1,3 @@
-# About
-
 # Getting Started
 1) Download the latest .yymps package from the [Releases](https://github.com/glebtsereteli/GMRoomLoader/releases) page.
 2) Import the package into your project.
