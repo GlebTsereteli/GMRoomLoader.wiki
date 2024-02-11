@@ -5,10 +5,10 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
 
 # Methods
 
-- Getters
-    - ttt
-- Cleanup
-    - .cleanup()
+* Getters
+    * ttt
+* [Cleanup](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#%E2%84%B9%EF%B8%8F-cleanup)
+    * [.cleanup()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-cleanup---undefined)
 
 # ℹ️ Getters
 This section covers two ways to retrieve loaded element IDs:
