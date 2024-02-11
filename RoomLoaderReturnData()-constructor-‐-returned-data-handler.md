@@ -10,7 +10,7 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
 - Cleanup
     - .cleanup()
 
-# Getters
+# ℹ️ Getters
 This section covers two ways to retrieve loaded element ids:
 1) Individual ID `.get_<element_type>(name)` getters using string names for lookup.
      * Sprites, Particle Systems and Sequences use their unique in-room names.
@@ -52,7 +52,7 @@ var _tilemaps = data.tilemaps();
 var _target = script_execute_ext(choose, _tilemaps);
 ```
 
-# Cleanup
+# ℹ️ Cleanup
 
 #### `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Destroys all loaded layers and all their elements. After calling this method, the instance becomes practically useless and should be dereferenced to be picked up by the [Garbage Collector](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
