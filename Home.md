@@ -15,4 +15,4 @@
 # Support
 Found a bug or have a feature request to suggest? Feel free to:
 * Open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new).
-* Ping me on either the [GameMaker](https://discord.gg/gamemaker) or the [GameMaker Kitchen](https://discord.gg/8krYCqr) Discord server `@glebtsereteli`.
+* Ping me `@glebtsereteli` on one of these Discord servers: [GameMaker](https://discord.gg/gamemaker), [GameMaker Kitchen](https://discord.gg/8krYCqr).
