@@ -3,7 +3,7 @@
 2) Import the package into your project.
    * Drag'n'drop the `GMRoomLoader.yymps` file into your project.
    * Import it manually via _Tools -> Import Local Package -> Locate `GMRoomLoader.yymps`, Open -> Add All -> Import._
-3) That's it! Check out the [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup) page to load your first room!
+3) That's it! Check out the [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup) page to load your first room and read the Documentation below to get familiar with everything GMRoomLoader has to offer.
 
 # Documentation
 * [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface) - main interface.
