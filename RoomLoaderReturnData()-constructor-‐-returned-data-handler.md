@@ -20,7 +20,7 @@ This section covers two ways to retrieve loaded element IDs:
 > [!TIP]
 > Use Instance Creation Code to target specific loaded instances using your own custom logic.
 
-#### `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
+#### 🔶 `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
 Returns an array of loaded instance IDs.
 
 #### Example
@@ -30,7 +30,7 @@ var _instances = data.get_instances();
 var _target = script_execute_ext(choose, _instances);
 ```
 
-#### `.get_tilemap(layer_name)` -> `Id.Tilemap` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+#### 🔶 `.get_tilemap(layer_name)` -> `Id.Tilemap` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Returns the loaded tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -42,7 +42,7 @@ Returns the loaded tilemap ID matching the given layer name, or `undefined` if i
 collision_tilemap = data.get_tilemap("tiles_collision");
 ```
 
-#### `.get_tilemaps()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm)>
+#### 🔶 `.get_tilemaps()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm)>
 Returns an array of loaded tilemap IDs.
 
 #### Example
@@ -54,7 +54,7 @@ var _target = script_execute_ext(choose, _tilemaps);
 
 # ℹ️ Cleanup
 
-#### `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+#### 🔶 `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Destroys all loaded layers and all their elements. After calling this method, the instance becomes practically useless and should be dereferenced to be picked up by the [Garbage Collector](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
 
 #### Example
