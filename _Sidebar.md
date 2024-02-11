@@ -6,6 +6,6 @@
   - [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler)
   - [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums)
   - [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration)
-- [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues)
 - [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ)
-- [Coming from GMRoomPack]() (coming soon)
+- [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues)
+- [Coming from GMRoomPack]() (WIP)
