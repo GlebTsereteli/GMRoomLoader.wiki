@@ -92,7 +92,7 @@ RoomLoader.data_remove(rm_level_castle);
 RoomLoader.data_remove(rm_level_forest, rm_level_cliffs);
 ```
 
-#### 🔶 `.dataremove_array(rooms)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
+#### 🔶 `.data_remove_array(rooms)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
 Removes data for all (initialized) rooms in the given array.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
