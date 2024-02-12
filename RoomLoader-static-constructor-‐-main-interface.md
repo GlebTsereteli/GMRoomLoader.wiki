@@ -213,7 +213,7 @@ In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomL
 * Both filters have their own sets of methods and can be active either on their own or together.
 * Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata) method.
 
-## Whitelist Methods
+## 📍 Whitelist
 #### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
 Whitelists all given layer names.
 | Argument | Type | Description |
@@ -239,7 +239,7 @@ Resets the whitelist by removing previously set layer names.
 RoomLoader.layer_whitelist_reset();
 ```
 
-## Blacklist Methods
+## 📍 Blacklist
 
 #### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
 Adds all given layers to the Blacklist filter.
