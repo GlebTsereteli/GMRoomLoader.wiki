@@ -107,13 +107,24 @@ Returns the created Particle System ID matching the given name, or `undefined` i
 
 #### Example
 ```js
-// Gets the particle system named "particles_smoke" and if found, progresses it by 3 seconds:
+// Get the particle system named "particles_smoke" and if found, progress it by 3 seconds:
 var _smoke_particles = data.get_particle_system("particles_smoke");
 if (_smoke_particles != undefined) {
     repeat (game_get_speed(gamespeed_fps) * 3) {
         part_system_update(_smoke_particles);
     }
 }
+```
+
+---
+
+#### 🔶 `.get_particle_systems()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.ParticleSystem](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Systems/Particle_Systems.htm)>
+Returns an array of created Particle System IDs.
+
+#### Example
+```js
+// Get all particle systems and clears them:
+array_foreach(data.get_particle_systems(), part_system_clear);
 ```
 
 ---
