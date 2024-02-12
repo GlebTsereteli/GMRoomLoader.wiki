@@ -40,7 +40,7 @@ Returns an array of loaded instance IDs.
 
 #### Example
 ```js
-// Gets an array of instances and targets a random one:
+// Get an array of instances and target a random one:
 var _instances = data.get_instances();
 var _target = script_execute_ext(choose, _instances);
 ```
@@ -55,7 +55,7 @@ Returns the loaded tilemap ID matching the given layer name, or `undefined` if i
 
 #### Example
 ```js
-// Gets the tilemap on the "tiles_collision" layer to be used for collision:
+// Get the tilemap on the "tiles_collision" layer and use it for collision:
 collision_tilemap = data.get_tilemap("tiles_collision");
 ```
 
@@ -64,7 +64,7 @@ Returns an array of loaded tilemap IDs.
 
 #### Example
 ```js
-// Gets an array of tilemaps and targets a random one:
+// Get an array of tilemaps and target a random one:
 var _tilemaps = data.tilemaps();
 var _target = script_execute_ext(choose, _tilemaps);
 ```
@@ -79,7 +79,7 @@ Returns the loaded sprite ID matching the given name, or `undefined` if it doesn
 
 #### Example
 ```js
-// Gets the sprite named "graphic_259B3093" and if found, randomly rotates it:
+// Get the sprite named "graphic_259B3093" and if found, rotate it randomly:
 var _sprite = data.get_sprite("graphic_259B3093");
 if (_sprite != undefined) {
     layer_sprite_angle(_sprite, irandom(360));
@@ -91,7 +91,7 @@ Returns an array of all loaded sprite IDs.
 
 #### Example
 ```js
-// Gets an array of all loaded sprites and blends them red:
+// Get an array of all loaded sprites and blend them red:
 array_foreach(data.get_sprites(), function(_sprite) {
     layer_sprite_blend(_sprite, c_red);
 });
@@ -123,7 +123,7 @@ Returns an array of created Particle System IDs.
 
 #### Example
 ```js
-// Get all particle systems and position them randonly around the player:
+// Get all particle systems and position them randomly around the player:
 array_foreach(data.ref.get_particle_systems(), function(_ps) {
     var _offset = irandom_range(32, 96);
     var _angle = irandom(360);
