@@ -121,7 +121,7 @@ Returns an array of created Particle System IDs.
 
 #### Example
 ```js
-// Get all particle systems and position them randomly around the player:
+// Get particle systems and position them randomly around the player:
 array_foreach(data.ref.get_particle_systems(), function(_ps) {
     var _offset = irandom_range(32, 96);
     var _angle = irandom(360);
@@ -136,7 +136,7 @@ array_foreach(data.ref.get_particle_systems(), function(_ps) {
 # ℹ️ Cleanup
 
 #### 🔶 `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Destroys all created layers and all their elements. After calling this method, the instance becomes practically useless and should be dereferenced to be picked up by the [Garbage Collector](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
+Destroys created layers and their elements. After calling this method, the instance becomes practically useless and should be dereferenced to be picked up by the [Garbage Collector](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
 
 #### Example
 ```js
