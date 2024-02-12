@@ -103,12 +103,12 @@ array_foreach(data.get_sprites(), function(_sprite) {
 Returns the created Particle System ID matching the given name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
-| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The particle_system to search for. |
+| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The particle system to search for. |
 
 #### Example
 ```js
 // Gets the particle system named "particles_smoke" and if found, progresses it by 3 seconds:
-var _smoke_particles = data.get_particle("particles_smoke");
+var _smoke_particles = data.get_particle_system("particles_smoke");
 if (_smoke_particles != undefined) {
     repeat (game_get_speed(gamespeed_fps) * 3) {
         part_system_update(_smoke_particles);
