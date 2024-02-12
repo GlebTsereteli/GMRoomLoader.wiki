@@ -116,8 +116,6 @@ if (_smoke_particles != undefined) {
 }
 ```
 
----
-
 #### 🔶 `.get_particle_systems()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.ParticleSystem](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Systems/Particle_Systems.htm)>
 Returns an array of created Particle System IDs.
 
