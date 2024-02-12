@@ -145,7 +145,8 @@ Returns the created Sequence ID matching the given name, or `undefined` if not f
 // Gets the created Sequence ID named "seq_window" and if found, randomizes its playhead position:
 var _seq_window = data.get_particle_system("seq_window");
 if (_seq_window != undefined) {
-    layer_sequence_headpos(_seq_window, random(layer_sequence_get_length()));
+    var _length = layer_sequence_get_length(_seq_window);
+    layer_sequence_headpos(_seq_window, random(_length));
 }
 ```
 
