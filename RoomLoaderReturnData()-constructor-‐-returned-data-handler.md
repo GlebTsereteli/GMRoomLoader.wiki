@@ -148,8 +148,6 @@ if (_seq_window != undefined) {
 }
 ```
 
----
-
 #### 🔶 `.get_sequences()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Sequence](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sequences/Sequences.htm)>
 Returns an array of all created Sequence IDs.
 
@@ -159,6 +157,23 @@ Returns an array of all created Sequence IDs.
 array_foreach(data.ref.get_sequences(), function(_sequence) {
     layer_sequence_speedscale(_sequence, random(0.75, 1.25));
 });
+```
+
+---
+
+#### 🔶 `.get_background(name)` -> [Id.Background](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Background_Layers/Background_Layers.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+Returns the created Background ID matching the given layer name, or `undefined` if it doesn't exist.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Background layer name to search for. |
+
+#### Example
+```js
+// Gets the created Background ID on the "bg_clouds" layer and if found, blends it orange:
+var _bg_clouds = data.get_background("bg_clouds");
+if (_bg_clouds != undefined) {
+    layer_background_blend(_bg_clouds, c_orange);
+}
 ```
 
 # ℹ️ Cleanup
