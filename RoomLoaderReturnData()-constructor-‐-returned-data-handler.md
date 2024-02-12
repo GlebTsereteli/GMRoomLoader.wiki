@@ -104,7 +104,7 @@ array_foreach(data.get_sprites(), function(_sprite) {
 Returns the created Particle System ID matching the given name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
-| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Particle System to search for. |
+| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Particle System name to search for. |
 
 #### Example
 ```js
