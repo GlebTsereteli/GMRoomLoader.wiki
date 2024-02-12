@@ -48,7 +48,7 @@ var _target = script_execute_ext(choose, _instances);
 
 ---
 
-#### 🔶 `.get_tilemap(layer_name)` -> `Id.Tilemap` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+#### 🔶 `.get_tilemap(layer_name)` -> [Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Returns the created Tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
