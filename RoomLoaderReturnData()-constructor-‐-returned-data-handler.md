@@ -28,7 +28,7 @@ This section covers two ways to retrieve created element IDs:
 1) Individual ID `.get_<element_type>(name)` getters using string names for lookup.
      * Sprites, Particle Systems and Sequences use their unique in-room names.
      * Tilemaps and Backgrounds use the name of the layer they're on.
-     * These are supported for all element types **except Instances** due to internal GameMaker limitations. Given instances are considered the most commonly used asset type and there could be up to thousands of        them in a room, storing a unique string ID for each instance is considered inefficient and is not currently supported.
+     * These are supported for all element types **except Instances** due to internal GameMaker limitations. Given instances are considered the most commonly used asset type and there could be up to thousands of them in a room, storing a unique string ID for each instance is considered inefficient and is not currently supported.
 4) Type-based `.get<element_type>s()` getters that return an array of element IDs.
 > [!TIP]
 > Use Instance Creation Code to target specific created instances using your own custom logic.
@@ -56,7 +56,7 @@ Returns the created Tilemap ID matching the given layer name, or `undefined` if 
 #### Example
 ```js
 // Gets the created Tilemap ID on the "tiles_collision" layer and uses it for collision:
-collision_tilemap = data.get_tilemap("tiles_collision");
+collision_tilemap = (data.get_tilemap("tiles_collision") ?? noone);
 ```
 
 #### 🔶 `.get_tilemaps()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm)>
