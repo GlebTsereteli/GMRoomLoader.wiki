@@ -52,7 +52,7 @@ var _target = script_execute_ext(choose, _instances);
 Returns the created Tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
-| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Tilemap layer name to search for. |
+| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Tile layer name to search for. |
 
 #### Example
 ```js
