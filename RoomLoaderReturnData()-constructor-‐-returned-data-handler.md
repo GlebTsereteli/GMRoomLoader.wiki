@@ -87,7 +87,7 @@ if (_sprite != undefined) {
 }
 ```
 
-#### 🔶 `.get_sprites()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<Id.Sprite>
+#### 🔶 `.get_sprites()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<`Id.Sprite`>
 Returns an array of all created Sprite IDs.
 
 #### Example
