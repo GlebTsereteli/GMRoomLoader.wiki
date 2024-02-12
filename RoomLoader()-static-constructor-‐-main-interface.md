@@ -247,11 +247,11 @@ RoomLoader.layer_whitelist_remove("trees", "rocks");
 ```
 
 #### 🔶 `.layer_whitelist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Resets the whitelist by removing previously set layer names.
+Resets the Whitelist by removing previously set layer names.
 
 #### Example
 ```js
-// Resets the whitelist:
+// Resets the Whitelist:
 RoomLoader.layer_whitelist_reset();
 ```
 
