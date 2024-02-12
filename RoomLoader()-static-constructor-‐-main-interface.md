@@ -176,7 +176,7 @@ Loads the given room's instances at the given coordinates, layer and [origin]. R
 #### Example
 ```js
 // Loads rm_level_castle's instances at arbitrary coordinates on the "Instances" layer:
-var _layer = layer_get_id(some_layer_name);
+var _layer = layer_get_id("Instances");
 RoomLoader.load_instances_layer(rm_level_castle, some_x, some_y, _layer);
 
 // Loads rm_level_castle's instances at the bottom-left corner of the room on the "Instances" layer
