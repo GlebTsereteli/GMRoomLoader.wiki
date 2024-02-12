@@ -19,15 +19,15 @@ It is a statically initialized, namespace-like constructor. It is **not designed
     * [.load(room, x, y, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)
     * [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
     * [.load_instances_depth(room, x, y, depth, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
-* [Whitelist/Blacklist Layer Filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-whitelistblacklist-layer-filtering)
+* [Whitelist/Blacklist Layer Filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-whitelistblacklist-layer-filtering)
     * [Whitelist](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-whitelist)
-        * layer_whitelist_add()
-        * layer_whitelist_remove()
-        * layer_whitelist_reset()
+        * [layer_whitelist_add()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_whitelist_addlayer_name----structroomloader)
+        * [layer_whitelist_remove()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_whitelist_removelayer_name----structroomloader)
+        * [layer_whitelist_reset()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_whitelist_reset---structroomloader)
     * [Blacklist](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-blacklist)
-        * layer_blacklist_add()
-        * layer_blacklist_remove()
-        * layer_blacklist_reset()
+        * [layer_blacklist_add()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_addlayer_name----structroomloader)
+        * [layer_blacklist_remove()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_removelayer_name----structroomloader)
+        * [layer_blacklist_reset()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_reset---structroomloader)
 
 # ℹ️ Data Handling
 
