@@ -7,10 +7,10 @@
 4) For more information, check out the [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ), [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues), [Coming from GMRoomPack (WIP)](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) and [Feature Ideas](https://github.com/glebtsereteli/GMRoomLoader/wiki/Feature-Ideas) pages.
 
 # Documentation
-* [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface) - main interface.
-* [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) - returned data handler.
-* [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums) - Origin and Flags variations.
-* [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration) - behavior configuration.
+* [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface). Main interface - handles data and loads rooms.
+* [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler). Stores created elements - provides getters and handles cleanup.
+* [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums). Origin and Flags variations.
+* [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration). Configure various GMRoomLoader behaviors.
 
 # Support
 * Found a bug or have a feature request? Please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new).
