@@ -178,7 +178,7 @@ if (_bg_clouds != undefined) {
 }
 ```
 
-#### 🔶 `.get_backgrounds()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Sequence](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sequences/Sequences.htm)>
+#### 🔶 `.get_backgrounds()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Background](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Background_Layers/Background_Layers.htm)>
 Returns an array of all created Background IDs.
 
 #### Example
