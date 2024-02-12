@@ -1,5 +1,5 @@
 ### 📍 I'm loading a room using RoomLoader's .load() method and everything works fine, but loaded layers appear behind the already existing layers in the room. How can I fix that?
-Mind your depth! GMRoomLoader will create room layers at the exact depths assigned to them in the Room Editor. So if the room you're loading other rooms into already has a few layers, make sure to manage their depths in a way for the loaded layers to be either in front or behind them, depending on your exact use case.
+Mind your depth! GMRoomLoader creates room layers at the exact depths assigned in the Room Editor. If the room you're loading other rooms into has a few layers, make sure to manage their depths in a way to be either in front or behind existing layers, depending on your exact use case.
 
 ---
 
