@@ -29,8 +29,6 @@ It is a statically initialized, namespace-like constructor. It is **not designed
         * [layer_blacklist_remove()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_removelayer_name----structroomloader)
         * [layer_blacklist_reset()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_reset---structroomloader)
 
----
-
 # ℹ️ Data Handling
 
 ## 📍 Initialization
