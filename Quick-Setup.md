@@ -16,4 +16,4 @@ room_data.cleanup();
 
 ---
 
-That's about it for the basic setup! Check out the [Documenation](https://github.com/glebtsereteli/GMRoomLoader/wiki#documentation) to learn more!
+That's about it for the basic setup! Check out the [Documentation](https://github.com/glebtsereteli/GMRoomLoader/wiki#documentation) to learn more!
