@@ -164,7 +164,7 @@ data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOM_LOADER_ORI
 ```
 
 #### 🔶 `.load_instances_layer(room, x, y, layer, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)> or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Loads the given room's instances at the given coordinates, layer and [origin]. Returns an array of instance IDs or `undefined` if the data for the given room hasn't been initialized.
+Loads the given room's instances at the given coordinates, layer and [origin]. Returns an array of created Instance IDs or `undefined` if the data for the given room hasn't been initialized.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load instances for. |
@@ -185,7 +185,7 @@ instances = RoomLoader.load_instances_layer(rm_level_castle, 0, room_height, "In
 ```
 
 #### 🔶 `.load_instances_depth(room, x, y, depth, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)> or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Loads the given room's instances at the given coordinates, depth and [origin]. Returns an array of instance IDs or `undefined` if the data for the given room hasn't been initialized.
+Loads the given room's instances at the given coordinates, depth and [origin]. Returns an array of created Instance IDs or `undefined` if the data for the given room hasn't been initialized.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load instances for. |
