@@ -1,4 +1,4 @@
-While GMRoomLoader provides various tools for handling room data, loading rooms and working with loaded elements, the following functions are all you need to get it working!
+While GMRoomLoader provides various tools for handling room data, loading rooms and working with created elements, the following functions are all you need to get it working!
 
 1) [Initialize](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) the data for the room you'd like to load at the start of your game.
 ```js
