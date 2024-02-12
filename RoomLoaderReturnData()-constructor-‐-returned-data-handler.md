@@ -6,7 +6,7 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
 
 > `RoomLoaderReturnData` is located in the `RoomLoaderMain` script.
 
-# Methods
+# 📋 Methods
 
 * [Getters](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#%E2%84%B9%EF%B8%8F-getters)
     * get_instances()
