@@ -1,4 +1,8 @@
+# Description
+
 The following config macros can be used to customize various `RoomLoader` behaviors.
+
+# Macros
 
 | Macro | Type | Default Value | Description |
 | ------------- | ------------- | ------------- | ------------- |
