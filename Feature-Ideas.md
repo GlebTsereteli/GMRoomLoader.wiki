@@ -6,7 +6,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Feature Ideas
 * `.take_screenshot(room)`. A method to generate room thumbnails at runtime.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize if room contents have changed since last cache.
-* Instance callback tied to object index.
+* Instance callbacks tied to object index.
 * Loading rooms mirrored and/or flipped.
 * Loading rooms over multiple steps.
 
