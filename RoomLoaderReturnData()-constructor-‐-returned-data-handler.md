@@ -150,6 +150,17 @@ if (_seq_window != undefined) {
 
 ---
 
+#### 🔶 `.get_sequences()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Sequence](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sequences/Sequences.htm)>
+Returns an array of created Sequence IDs.
+
+#### Example
+```js
+// Gets all created sequences and randomizes their speed scales:
+array_foreach(data.ref.get_sequences(), function(_sequence) {
+    layer_sequence_speedscale(_sequence, random(0.75, 1.25));
+});
+```
+
 # ℹ️ Cleanup
 
 #### 🔶 `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
