@@ -48,10 +48,14 @@ RoomLoader.load_instances_layer(rm_boss_spider, _x, _y, "Boss", ROOMLOADER_ORIGI
 
 ### Example
 ```js
-// Load rm_chunk_easy_01's Tilemaps:
+// Loads rm_chunk_easy_01's Tilemaps:
 RoomLoader.load(rm_chunk_easy_01, some_x, some_y, some_origin, ROOMLOADER_FLAG.TILEMAPS);
 
-// Load rm_chunk_hard_01's Instances, Sprites and Particle Systems: 
+// Loads rm_chunk_hard_03's Instances, Sprites and Particle Systems: 
 var _flags = (ROOMLOADER_FLAG.INSTANCES | ROOM_LOADER_FLAG.TILEMAPS | ROOM_LOADER_FLAG.PARTICLE_SYSTEMS);
-RoomLoader.load(rm_chunk_hard_01, some_x, some_y, some_origin, _flags);
+RoomLoader.load(rm_chunk_hard_03, some_x, some_y, some_origin, _flags);
+
+// Loads rm_chunk_mid_02 with flags set to All BUT Sequences:
+var _flags = (ROOMLOADER_FLAG.ALL & ~ROOMLOADER_FLAG.SEQUENCES);
+RoomLoader.load(rm_chunk_mid_02, some_x, some_y, some_origin, _flags);
 ```
