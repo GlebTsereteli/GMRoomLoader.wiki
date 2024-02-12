@@ -6,6 +6,8 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
 
 > `RoomLoaderReturnData` is located in the `RoomLoaderMain` script.
 
+---
+
 # 📋 Methods
 
 * [Getters](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#%E2%84%B9%EF%B8%8F-getters)
@@ -22,6 +24,8 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
     * get_backgrounds()
 * [Cleanup](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#%E2%84%B9%EF%B8%8F-cleanup)
     * [.cleanup()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-cleanup---undefined)
+
+---
 
 # ℹ️ Getters
 This section covers two ways to retrieve created element IDs:
@@ -187,6 +191,8 @@ array_foreach(data.ref.get_backgrounds(), function(_bg) {
     layer_background_index(_bg, irandom(_frames - 1));
 });
 ```
+
+---
 
 # ℹ️ Cleanup
 
