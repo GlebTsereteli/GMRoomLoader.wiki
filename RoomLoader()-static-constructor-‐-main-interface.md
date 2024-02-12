@@ -231,7 +231,7 @@ RoomLoader.layer_whitelist_add("trees", "rocks");
 ```
 
 #### 🔶 `.layer_whitelist_remove(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Removes all given layer names for the Whitelits filter.
+Removes all given layer names for the Whitelist filter.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to whitelist. |
