@@ -24,19 +24,19 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
     * [.cleanup()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-cleanup---undefined)
 
 # ℹ️ Getters
-This section covers two ways to retrieve loaded element IDs:
+This section covers two ways to retrieve created element IDs:
 1) Individual ID `.get_<element_type>(name)` getters using string names for lookup.
      * Sprites, Particle Systems and Sequences use their unique in-room names.
      * Tilemaps and Backgrounds use the name of the layer they're on.
      * These are supported for all element types **except Instances** due to internal GameMaker limitations. Given instances are considered the most commonly used asset type and there could be up to thousands of        them in a room, storing a unique string ID for each instance is considered inefficient and is not currently supported.
 4) Type-based `.get<element_type>s()` getters that return an array of element IDs.
 > [!TIP]
-> Use Instance Creation Code to target specific loaded instances using your own custom logic.
+> Use Instance Creation Code to target specific created instances using your own custom logic.
 
 ---
 
 #### 🔶 `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
-Returns an array of loaded instance IDs.
+Returns an array of created instance IDs.
 
 #### Example
 ```js
@@ -48,7 +48,7 @@ var _target = script_execute_ext(choose, _instances);
 ---
 
 #### 🔶 `.get_tilemap(layer_name)` -> `Id.Tilemap` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the loaded tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
+Returns the created tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to search for. |
@@ -60,7 +60,7 @@ collision_tilemap = data.get_tilemap("tiles_collision");
 ```
 
 #### 🔶 `.get_tilemaps()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm)>
-Returns an array of loaded tilemap IDs.
+Returns an array of created tilemap IDs.
 
 #### Example
 ```js
@@ -72,7 +72,7 @@ var _target = script_execute_ext(choose, _tilemaps);
 ---
 
 #### 🔶 `.get_sprite(name)` -> `Id.Sprite` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the loaded sprite ID matching the given name, or `undefined` if it doesn't exist.
+Returns the created sprite ID matching the given name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The sprite name to search for. |
@@ -87,11 +87,11 @@ if (_sprite != undefined) {
 ```
 
 #### 🔶 `.get_sprites()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<Id.Sprite>
-Returns an array of all loaded sprite IDs.
+Returns an array of created sprite IDs.
 
 #### Example
 ```js
-// Get an array of all loaded sprites and blend them red:
+// Get an array of created sprites and blend them red:
 array_foreach(data.get_sprites(), function(_sprite) {
     layer_sprite_blend(_sprite, c_red);
 });
@@ -136,7 +136,7 @@ array_foreach(data.ref.get_particle_systems(), function(_ps) {
 # ℹ️ Cleanup
 
 #### 🔶 `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Destroys all loaded layers and all their elements. After calling this method, the instance becomes practically useless and should be dereferenced to be picked up by the [Garbage Collector](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
+Destroys all created layers and all their elements. After calling this method, the instance becomes practically useless and should be dereferenced to be picked up by the [Garbage Collector](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Garbage_Collection/Garbage_Collection.htm).
 
 #### Example
 ```js
