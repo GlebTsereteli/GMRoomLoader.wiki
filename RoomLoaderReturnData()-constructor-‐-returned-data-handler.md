@@ -49,7 +49,7 @@ var _target = script_execute_ext(choose, _instances);
 ---
 
 #### 🔶 `.get_tilemap(layer_name)` -> [Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the created Tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
+Returns the created Tilemap ID matching the given layer name, or `undefined` if not found.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Tile layer name to search for. |
@@ -73,7 +73,7 @@ var _target = script_execute_ext(choose, _tilemaps);
 ---
 
 #### 🔶 `.get_sprite(name)` -> `Id.Sprite` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the created Sprite ID matching the given name, or `undefined` if it doesn't exist.
+Returns the created Sprite ID matching the given name, or `undefined` if not found.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Sprite name to search for. |
@@ -101,7 +101,7 @@ array_foreach(data.get_sprites(), function(_sprite) {
 ---
 
 #### 🔶 `.get_particle_system(name)` -> [Id.ParticleSystem](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Systems/Particle_Systems.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the created Particle System ID matching the given name, or `undefined` if it doesn't exist.
+Returns the created Particle System ID matching the given name, or `undefined` if not found.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Particle System name to search for. |
@@ -135,7 +135,7 @@ array_foreach(data.ref.get_particle_systems(), function(_ps) {
 ---
 
 #### 🔶 `.get_sequence(name)` -> [Id.Sequence](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sequences/Sequences.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the created Sequence ID matching the given name, or `undefined` if it doesn't exist.
+Returns the created Sequence ID matching the given name, or `undefined` if not found.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Sequence name to search for. |
@@ -163,7 +163,7 @@ array_foreach(data.ref.get_sequences(), function(_sequence) {
 ---
 
 #### 🔶 `.get_background(name)` -> [Id.Background](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Background_Layers/Background_Layers.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the created Background ID matching the given layer name, or `undefined` if it doesn't exist.
+Returns the created Background ID matching the given layer name, or `undefined` if not found.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Background layer name to search for. |
