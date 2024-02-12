@@ -11,15 +11,15 @@
 ### Members
 | Member | Description|
 | ------------- | ------------- |
-| `TOP_LEFT` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/597f7cbf-cfe7-440d-a1fc-c20b8cd3b95f) <br>Used by default via the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro. |
-| `TOP_CENTER` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/bd1b4874-d2d3-4d00-b71d-630ae6ee068e) |
-| `TOP_RIGHT` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/bfc6bccf-4378-42b0-bb99-e1830e1b811a) |
-| `MIDDLE_LEFT` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/e1f57a85-b481-4724-bc40-527b003ac849) |
-| `MIDDLE_CENTER` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/557976f4-40d5-44b8-89a9-34e202147929) |
-| `MIDDLE_RIGHT` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/c736bfde-a4c9-497f-8474-f4cb4dd9bb5e) |
-| `BOTTOM_LEFT` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/035216ee-92c1-458c-b9c6-f5089d4dbe3d) |
-| `BOTTOM_CENTER` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/fbcfbae4-a0e1-47ec-8342-a4b257f27af9) |
-| `BOTTOM_RIGHT` | ![image](https://github.com/glebtsereteli/GMRoomLoader/assets/50461722/a566f0f7-7337-4c26-922e-7b527cacfec1) |
+| `TOP_LEFT` | Used by default via the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro. |
+| `TOP_CENTER` | - |
+| `TOP_RIGHT` | - |
+| `MIDDLE_LEFT` | - |
+| `MIDDLE_CENTER` | - |
+| `MIDDLE_RIGHT` | - |
+| `BOTTOM_LEFT` | - |
+| `BOTTOM_CENTER` | - |
+| `BOTTOM_RIGHT` | - |
 
 ### Example
 ```js
