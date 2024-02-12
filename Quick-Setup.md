@@ -13,3 +13,7 @@ room_data = RoomLoader.load(rm_chunk_easy_01, some_x, some_y);
 ```js
 room_data.cleanup();
 ```
+
+---
+
+That's about it for the basic setup! Check out the [Documenation](https://github.com/glebtsereteli/GMRoomLoader/wiki#documentation) to learn more!
