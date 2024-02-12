@@ -133,6 +133,23 @@ array_foreach(data.ref.get_particle_systems(), function(_ps) {
 
 ---
 
+#### 🔶 `.get_sequence(name)` -> [Id.Sequence](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sequences/Sequences.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+Returns the created Sequence ID matching the given name, or `undefined` if it doesn't exist.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The sequence to search for. |
+
+#### Example
+```js
+// Get the sequence named "seq_window" and if found, randomizes its playhead position:
+var _seq_window = data.get_particle_system("seq_window");
+if (_seq_window != undefined) {
+    layer_sequence_headpos(_seq_window, random(layer_sequence_get_length()));
+}
+```
+
+---
+
 # ℹ️ Cleanup
 
 #### 🔶 `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
