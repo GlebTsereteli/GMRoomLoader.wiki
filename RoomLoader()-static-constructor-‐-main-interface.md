@@ -4,8 +4,6 @@
 It is a statically initialized, namespace-like constructor. It is **not designed to make instances of**. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the constructor name.
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
----
-
 # 📋 Methods
 * [Data Handling](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-data-handling)
     * [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization)
