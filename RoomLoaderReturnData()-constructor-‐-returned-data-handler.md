@@ -156,7 +156,7 @@ Returns an array of all created Sequence IDs.
 #### Example
 ```js
 // Gets an array of all created Sequence IDs and randomizes their speed scales:
-array_foreach(data.ref.get_sequences(), function(_sequence) {
+array_foreach(data.get_sequences(), function(_sequence) {
     layer_sequence_speedscale(_sequence, random(0.75, 1.25));
 });
 ```
@@ -184,7 +184,7 @@ Returns an array of all created Background IDs.
 #### Example
 ```js
 // Gets an array of all created Background IDs and randomizes their image indices:
-array_foreach(data.ref.get_backgrounds(), function(_bg) {
+array_foreach(data.get_backgrounds(), function(_bg) {
     var _frames = sprite_get_number(layer_background_get_sprite(_bg));
     layer_background_index(_bg, irandom(_frames - 1));
 });
