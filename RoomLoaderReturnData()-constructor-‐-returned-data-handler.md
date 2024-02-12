@@ -6,7 +6,17 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
 # Methods
 
 * [Getters](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#%E2%84%B9%EF%B8%8F-getters)
-    * ttt
+    * get_instances()
+    * get_tilemap(layer_name)
+    * get_tilemaps()
+    * get_sprite(name)
+    * get_sprites()
+    * get_particle_system(name)
+    * get_particle_systems()
+    * get_sequence(name)
+    * get_sequences()
+    * get_background(layer_name)
+    * get_backgrounds()
 * [Cleanup](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#%E2%84%B9%EF%B8%8F-cleanup)
     * [.cleanup()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-cleanup---undefined)
 
