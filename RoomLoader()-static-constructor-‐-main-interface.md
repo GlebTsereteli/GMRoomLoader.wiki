@@ -240,10 +240,10 @@ Removes all given layer names for the Whitelits filter.
 #### Example
 ```js
 // Removes the "buildings" layer name from Whitelist:
-RoomLoader.layer_blacklist_remove("buildings");
+RoomLoader.layer_whitelist_remove("buildings");
 
 // Removes "trees" and "rocks" layer names from Whitelist:
-RoomLoader.layer_blacklist_remove("trees", "rocks");
+RoomLoader.layer_whitelist_remove("trees", "rocks");
 ```
 
 #### 🔶 `.layer_whitelist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
