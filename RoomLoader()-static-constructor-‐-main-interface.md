@@ -259,6 +259,8 @@ Resets the whitelist by removing previously set layer names.
 RoomLoader.layer_whitelist_reset();
 ```
 
+---
+
 ## 📍 Blacklist
 
 #### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
