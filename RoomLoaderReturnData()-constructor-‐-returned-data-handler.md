@@ -37,8 +37,6 @@ This section covers two ways to retrieve created element IDs:
 > [!TIP]
 > Use Instance Creation Code to target specific created instances using your own custom logic.
 
----
-
 #### 🔶 `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
 Returns an array of all created Instance IDs.
 
