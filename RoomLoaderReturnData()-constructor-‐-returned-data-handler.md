@@ -33,6 +33,8 @@ This section covers two ways to retrieve loaded element IDs:
 > [!TIP]
 > Use Instance Creation Code to target specific loaded instances using your own custom logic.
 
+---
+
 #### 🔶 `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
 Returns an array of loaded instance IDs.
 
@@ -42,6 +44,8 @@ Returns an array of loaded instance IDs.
 var _instances = data.get_instances();
 var _target = script_execute_ext(choose, _instances);
 ```
+
+---
 
 #### 🔶 `.get_tilemap(layer_name)` -> `Id.Tilemap` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Returns the loaded tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
@@ -64,6 +68,36 @@ Returns an array of loaded tilemap IDs.
 var _tilemaps = data.tilemaps();
 var _target = script_execute_ext(choose, _tilemaps);
 ```
+
+---
+
+#### 🔶 `.get_sprite(name)` -> `Id.Sprite` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+Returns the loaded sprite ID matching the given name, or `undefined` if it doesn't exist.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The sprite name to search for. |
+
+#### Example
+```js
+// Gets the sprite named "graphic_259B3093" and if found, randomly rotates it:
+var _sprite = data.get_sprite("graphic_259B3093");
+if (_sprite != undefined) {
+    layer_sprite_angle(_sprite, irandom(360));
+}
+```
+
+#### 🔶 `.get_sprites()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<Id.Sprite>
+Returns an array of all loaded sprite IDs.
+
+#### Example
+```js
+// Gets an array of all loaded sprites and blends them red:
+array_foreach(data.get_sprites(), function(_sprite) {
+    layer_sprite_blend(_sprite, c_red);
+});
+```
+
+---
 
 # ℹ️ Cleanup
 
