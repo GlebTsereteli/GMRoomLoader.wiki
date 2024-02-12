@@ -43,7 +43,7 @@ Initializes data for all given rooms.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to initialize data for. |
-| `...` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | Another room to initialize data for, supports _any_ amount of arguments. |
+| `...` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | More rooms to initialize data for. Supports any amount of arguments. |
 
 #### Example
 ```js
@@ -89,7 +89,7 @@ Removes data for all (initialized) given rooms.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to remove data for. |
-| `...` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | Another room to remove data for, supports  _any_ amount of arguments. |
+| `...` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | More rooms to remove data for. Supports any amount of arguments. |
 
 #### Example
 ```js
@@ -215,11 +215,11 @@ In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomL
 
 ## 📍 Whitelist
 #### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
-Whitelists all given layer names.
+Adds all given layer names to the Whitelist filter.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to whitelist. |
-| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
+| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | More layer names. Supports any amount of arguments. |
 
 #### Example
 ```js
@@ -228,6 +228,22 @@ RoomLoader.layer_whitelist_add("buildings");
 
 // Whitelists the "trees" and "rocks" layer names:
 RoomLoader.layer_whitelist_add("trees", "rocks");
+```
+
+#### 🔶 `.layer_whitelist_remove(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
+Removes all given layer names for the Whitelits filter.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to whitelist. |
+| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | More layer names. Supports any amount of arguments. |
+
+#### Example
+```js
+// Removes the "buildings" layer name from Whitelist:
+RoomLoader.layer_blacklist_remove("buildings");
+
+// Removes "trees" and "rocks" layer names from Whitelist:
+RoomLoader.layer_blacklist_remove("trees", "rocks");
 ```
 
 #### 🔶 `.layer_whitelist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
