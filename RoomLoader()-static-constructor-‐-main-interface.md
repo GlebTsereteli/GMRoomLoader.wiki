@@ -20,11 +20,11 @@ It is a statically initialized, namespace-like constructor. It is **not designed
     * [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
     * [.load_instances_depth(room, x, y, depth, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
 * [Whitelist/Blacklist Layer Filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-whitelistblacklist-layer-filtering)
-    * Whitelist
+    * [Whitelist](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-whitelist)
         * layer_whitelist_add()
         * layer_whitelist_remove()
         * layer_whitelist_reset()
-    * Blacklist
+    * [Blacklist](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-blacklist)
         * layer_blacklist_add()
         * layer_blacklist_remove()
         * layer_blacklist_reset()
