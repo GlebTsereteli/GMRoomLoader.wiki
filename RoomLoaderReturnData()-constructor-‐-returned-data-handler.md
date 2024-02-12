@@ -36,11 +36,11 @@ This section covers two ways to retrieve created element IDs:
 ---
 
 #### 🔶 `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
-Returns an array of created instance IDs.
+Returns an array of all created Instance IDs.
 
 #### Example
 ```js
-// Gets an array of instances and targets a random one:
+// Gets an array of all created Instance IDs and targets a random one:
 var _instances = data.get_instances();
 var _target = script_execute_ext(choose, _instances);
 ```
@@ -48,23 +48,23 @@ var _target = script_execute_ext(choose, _instances);
 ---
 
 #### 🔶 `.get_tilemap(layer_name)` -> `Id.Tilemap` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the created tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
+Returns the created Tilemap ID matching the given layer name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to search for. |
 
 #### Example
 ```js
-// Gets the tilemap on the "tiles_collision" layer and uses it for collision:
+// Gets the created Tilemap ID on the "tiles_collision" layer and uses it for collision:
 collision_tilemap = data.get_tilemap("tiles_collision");
 ```
 
 #### 🔶 `.get_tilemaps()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm)>
-Returns an array of created tilemap IDs.
+Returns an array of all created Tilemap IDs.
 
 #### Example
 ```js
-// Gets an array of tilemaps and targets a random one:
+// Gets an array of all created Tilemap IDs and targets a random one:
 var _tilemaps = data.tilemaps();
 var _target = script_execute_ext(choose, _tilemaps);
 ```
@@ -72,26 +72,26 @@ var _target = script_execute_ext(choose, _tilemaps);
 ---
 
 #### 🔶 `.get_sprite(name)` -> `Id.Sprite` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the created sprite ID matching the given name, or `undefined` if it doesn't exist.
+Returns the created Sprite ID matching the given name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
-| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The sprite name to search for. |
+| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Sprite name to search for. |
 
 #### Example
 ```js
-// Gets the sprite named "graphic_259B3093" and if found, rotates it randomly:
-var _sprite = data.get_sprite("graphic_259B3093");
+// Gets the created Sprite ID named "sprite_star" and if found, rotates it randomly:
+var _sprite = data.get_sprite("sprite_star");
 if (_sprite != undefined) {
     layer_sprite_angle(_sprite, irandom(360));
 }
 ```
 
 #### 🔶 `.get_sprites()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<Id.Sprite>
-Returns an array of created sprite IDs.
+Returns an array of all created Sprite IDs.
 
 #### Example
 ```js
-// Gets an array of created sprites and blends them red:
+// Gets an array of all created Sprite IDs and blends them red:
 array_foreach(data.get_sprites(), function(_sprite) {
     layer_sprite_blend(_sprite, c_red);
 });
@@ -103,11 +103,11 @@ array_foreach(data.get_sprites(), function(_sprite) {
 Returns the created Particle System ID matching the given name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
-| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The particle system to search for. |
+| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Particle System to search for. |
 
 #### Example
 ```js
-// Gets the particle system named "particles_smoke" and if found, progresses it by 3 seconds:
+// Gets the Particle System ID named "particles_smoke" and if found, progresses it by 3 seconds:
 var _smoke_particles = data.get_particle_system("particles_smoke");
 if (_smoke_particles != undefined) {
     repeat (game_get_speed(gamespeed_fps) * 3) {
@@ -117,11 +117,11 @@ if (_smoke_particles != undefined) {
 ```
 
 #### 🔶 `.get_particle_systems()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.ParticleSystem](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Systems/Particle_Systems.htm)>
-Returns an array of created Particle System IDs.
+Returns an array of all created Particle System IDs.
 
 #### Example
 ```js
-// Get particle systems and positions them randomly around the player:
+// Gets an array of all created Particle System IDs and positions them randomly around the player:
 array_foreach(data.ref.get_particle_systems(), function(_ps) {
     var _offset = irandom_range(32, 96);
     var _angle = irandom(360);
@@ -137,11 +137,11 @@ array_foreach(data.ref.get_particle_systems(), function(_ps) {
 Returns the created Sequence ID matching the given name, or `undefined` if it doesn't exist.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
-| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The sequence to search for. |
+| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Sequence name to search for. |
 
 #### Example
 ```js
-// Gets the sequence named "seq_window" and if found, randomizes its playhead position:
+// Gets the created Sequence ID named "seq_window" and if found, randomizes its playhead position:
 var _seq_window = data.get_particle_system("seq_window");
 if (_seq_window != undefined) {
     layer_sequence_headpos(_seq_window, random(layer_sequence_get_length()));
@@ -151,11 +151,11 @@ if (_seq_window != undefined) {
 ---
 
 #### 🔶 `.get_sequences()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Sequence](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sequences/Sequences.htm)>
-Returns an array of created Sequence IDs.
+Returns an array of all created Sequence IDs.
 
 #### Example
 ```js
-// Gets all created sequences and randomizes their speed scales:
+// Gets an array of all created Sequence IDs and randomizes their speed scales:
 array_foreach(data.ref.get_sequences(), function(_sequence) {
     layer_sequence_speedscale(_sequence, random(0.75, 1.25));
 });
