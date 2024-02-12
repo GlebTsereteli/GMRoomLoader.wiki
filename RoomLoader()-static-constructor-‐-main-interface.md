@@ -242,35 +242,39 @@ RoomLoader.layer_whitelist_reset();
 ## 📍 Blacklist
 
 #### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Adds all given layers to the Blacklist filter.
+Adds all given layer names to the Blacklist filter.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to blacklist. |
-| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
+| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | More layer names. Supports any amount of arguments. |
 
 #### Example
 ```js
 // Blacklists the "buildings" layer name:
-RoomLoader.layer_blacklist_set("buildings");
+RoomLoader.layer_blacklist_add("buildings");
 
 // Blacklists the "trees" and "rocks" layer names:
-RoomLoader.layer_blacklist_set("trees", "rocks");
+RoomLoader.layer_blacklist_add("trees", "rocks");
 ```
 
 #### 🔶 `.layer_blacklist_remove(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Blacklists all given layer names for future loading.
+Removes all given layer names for the Blacklist filter.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to blacklist. |
-| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | Supports _any_ amount of arguments. |
+| `...` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | More layer names. Supports any amount of arguments. |
 
 #### Example
 ```js
+// Removes the "buildings" layer name from Blacklist:
+RoomLoader.layer_blacklist_remove("buildings");
 
+// Removes "trees" and "rocks" layer names from Blacklist:
+RoomLoader.layer_blacklist_remove("trees", "rocks");
 ```
 
 #### 🔶 `.layer_blacklist_reset()` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)
-Resets the Blacklist by removing previously set layer names.
+Resets the Blacklist by removing all previously added layer names.
 
 #### Example
 ```js
