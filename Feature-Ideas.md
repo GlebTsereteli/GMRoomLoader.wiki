@@ -1,7 +1,7 @@
 # Description
 The following list of ideas includes features that might or might not be introduced in the future.
 
-If you have a feature you'd like to suggest, please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new) with the **$\color{#61A2F2}{\textsf{feature request}}$** tag assigned and Gleb will consider it.
+If you have a feature you'd like to suggest, please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new) with the **$\color{#61A2F2}{\textsf{feature request}}$** tag assigned.
 
 # Feature Ideas
 * `.take_screenshot(room)`. A method to generate room thumbnails at runtime.
