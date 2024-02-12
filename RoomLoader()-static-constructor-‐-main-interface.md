@@ -82,7 +82,7 @@ RoomLoader.data_init_prefix("rm_level_");
 ---
 
 ## 📍 Removal
-Even though the initialized room data doesn't take _too much_ space, you still might want to unload it for rooms that are no longer needed. The following methods follow the [initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#initialization) structure and remove initialized room data from [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s internal data pool.
+Even though the initialized room data doesn't take _too much_ space, you still might want to unload it for rooms that are no longer needed. The following methods follow the [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) structure and remove initialized room data from [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s internal data pool.
 
 #### 🔶 `.data_remove(room, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
 Removes data for all (initialized) given rooms.
