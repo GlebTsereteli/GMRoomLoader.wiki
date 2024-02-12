@@ -123,7 +123,7 @@ Returns an array of all created Particle System IDs.
 #### Example
 ```js
 // Gets an array of all created Particle System IDs and positions them randomly around the player:
-array_foreach(data.ref.get_particle_systems(), function(_ps) {
+array_foreach(data.get_particle_systems(), function(_ps) {
     var _offset = irandom_range(32, 96);
     var _angle = irandom(360);
     var _x = obj_player.x + lengthdir_x(_offset, _angle);
