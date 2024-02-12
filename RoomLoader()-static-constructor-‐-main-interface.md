@@ -32,10 +32,10 @@ It is a statically initialized, namespace-like constructor. It is **not designed
 # ℹ️ Data Handling
 
 ## 📍 Initialization
-The following methods initialize the data for the given rooms to be loaded later.
+The following methods initialize room data to be loaded later.
 
 > [!IMPORTANT]
-> While GMRoomLoader is designed to be as performant as possible, this part will cost you the most, as it utilizes `room_get_info()` to fetch and process room data for future loading.
+> While GMRoomLoader is designed to be as performant as possible, this part is the most performace-heavy, as it utilizes `room_get_info()` to fetch and process room data for future loading.
 > It's best to call these methods _at the very start of your game_, or if you're working with large volumes and need to load/unload data throughout the game - _between levels, hidden behind a transition/loading screen_.
 
 #### 🔶 `.data_init(room, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
