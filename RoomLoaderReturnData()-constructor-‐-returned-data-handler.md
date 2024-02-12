@@ -176,6 +176,18 @@ if (_bg_clouds != undefined) {
 }
 ```
 
+#### 🔶 `.get_backgrounds()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Sequence](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sequences/Sequences.htm)>
+Returns an array of all created Background IDs.
+
+#### Example
+```js
+// Gets an array of all created Background IDs and randomizes their image indices:
+array_foreach(data.ref.get_backgrounds(), function(_bg) {
+    var _frames = sprite_get_number(layer_background_get_sprite(_bg));
+    layer_background_index(_bg, irandom(_frames - 1));
+});
+```
+
 # ℹ️ Cleanup
 
 #### 🔶 `.cleanup()` -> [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
