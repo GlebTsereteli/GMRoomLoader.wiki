@@ -40,7 +40,7 @@ Returns an array of created instance IDs.
 
 #### Example
 ```js
-// Get an array of instances and target a random one:
+// Gets an array of instances and targets a random one:
 var _instances = data.get_instances();
 var _target = script_execute_ext(choose, _instances);
 ```
@@ -55,7 +55,7 @@ Returns the created tilemap ID matching the given layer name, or `undefined` if 
 
 #### Example
 ```js
-// Get the tilemap on the "tiles_collision" layer and use it for collision:
+// Gets the tilemap on the "tiles_collision" layer and uses it for collision:
 collision_tilemap = data.get_tilemap("tiles_collision");
 ```
 
@@ -64,7 +64,7 @@ Returns an array of created tilemap IDs.
 
 #### Example
 ```js
-// Get an array of tilemaps and target a random one:
+// Gets an array of tilemaps and targets a random one:
 var _tilemaps = data.tilemaps();
 var _target = script_execute_ext(choose, _tilemaps);
 ```
@@ -79,7 +79,7 @@ Returns the created sprite ID matching the given name, or `undefined` if it does
 
 #### Example
 ```js
-// Get the sprite named "graphic_259B3093" and if found, rotate it randomly:
+// Gets the sprite named "graphic_259B3093" and if found, rotates it randomly:
 var _sprite = data.get_sprite("graphic_259B3093");
 if (_sprite != undefined) {
     layer_sprite_angle(_sprite, irandom(360));
@@ -91,7 +91,7 @@ Returns an array of created sprite IDs.
 
 #### Example
 ```js
-// Get an array of created sprites and blend them red:
+// Gets an array of created sprites and blends them red:
 array_foreach(data.get_sprites(), function(_sprite) {
     layer_sprite_blend(_sprite, c_red);
 });
@@ -107,7 +107,7 @@ Returns the created Particle System ID matching the given name, or `undefined` i
 
 #### Example
 ```js
-// Get the particle system named "particles_smoke" and if found, progress it by 3 seconds:
+// Gets the particle system named "particles_smoke" and if found, progresses it by 3 seconds:
 var _smoke_particles = data.get_particle_system("particles_smoke");
 if (_smoke_particles != undefined) {
     repeat (game_get_speed(gamespeed_fps) * 3) {
@@ -121,7 +121,7 @@ Returns an array of created Particle System IDs.
 
 #### Example
 ```js
-// Get particle systems and position them randomly around the player:
+// Get particle systems and positions them randomly around the player:
 array_foreach(data.ref.get_particle_systems(), function(_ps) {
     var _offset = irandom_range(32, 96);
     var _angle = irandom(360);
@@ -141,7 +141,7 @@ Returns the created Sequence ID matching the given name, or `undefined` if it do
 
 #### Example
 ```js
-// Get the sequence named "seq_window" and if found, randomizes its playhead position:
+// Gets the sequence named "seq_window" and if found, randomizes its playhead position:
 var _seq_window = data.get_particle_system("seq_window");
 if (_seq_window != undefined) {
     layer_sequence_headpos(_seq_window, random(layer_sequence_get_length()));
