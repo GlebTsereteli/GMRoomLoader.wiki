@@ -13,6 +13,6 @@
 * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration) - behavior configuration.
 
 # Support
-Found a bug or have a feature request to suggest? Feel free to:
+Found a bug or have a feature request? Feel free to:
 * Open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new).
 * Ping me `@glebtsereteli` on one of these Discord servers: [GameMaker](https://discord.gg/gamemaker), [GameMaker Kitchen](https://discord.gg/8krYCqr).
