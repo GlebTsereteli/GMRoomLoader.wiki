@@ -9,3 +9,4 @@
 - [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ)
 - [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues)
 - [Coming from GMRoomPack](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) (WIP)
+- [Feature Ideas](https://github.com/glebtsereteli/GMRoomLoader/wiki/Feature-Ideas)
