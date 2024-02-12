@@ -19,7 +19,15 @@ It is a statically initialized constructor that acts as a "namespace" of sorts a
     * [.load(room, x, y, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)
     * [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
     * [.load_instances_depth(room, x, y, depth, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
-- [Whitelist/Blacklist Layer Filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-whitelistblacklist-layer-filtering)
+* [Whitelist/Blacklist Layer Filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#%E2%84%B9%EF%B8%8F-whitelistblacklist-layer-filtering)
+    * Whitelist
+        * layer_whitelist_add()
+        * layer_whitelist_remove()
+        * layer_whitelist_reset()
+    * Blacklist
+        * layer_blacklist_add()
+        * layer_blacklist_remove()
+        * layer_blacklist_reset()
 
 # ℹ️ Data Handling
 
