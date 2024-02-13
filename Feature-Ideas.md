@@ -5,6 +5,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 # Feature Ideas
 * Logging and throwing errors.
+* `RoomLoaderFlags()` fluent interface constructor to build flags without using bitwise math.
 * Demo: multiple examples with ImGui controls and info.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
