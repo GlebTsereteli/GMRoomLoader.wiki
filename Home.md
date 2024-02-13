@@ -2,7 +2,7 @@
 1) Download the latest .yymps package from the [Releases](https://github.com/glebtsereteli/GMRoomLoader/releases) page.
 2) Import the package into your project.
    * Drag'n'drop the `GMRoomLoader.yymps` file into your project.
-   * OR import it via _Tools -> Import Local Package -> Locate `GMRoomLoader.yymps`, Open -> Add All -> Import._
+   * OR import it via Tools -> Import Local Package.
 3) You're good to go! Check out the [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup) page to load your first room and read the [Documentation](https://github.com/glebtsereteli/GMRoomLoader/wiki#documentation) below to get familiar with everything GMRoomLoader has to offer.
 4) For more information, check out the [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ), [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues), [Coming from GMRoomPack (WIP)](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) and [Feature Ideas](https://github.com/glebtsereteli/GMRoomLoader/wiki/Feature-Ideas) pages.
 
