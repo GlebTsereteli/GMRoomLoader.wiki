@@ -213,7 +213,7 @@ In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomL
 * Whitelisting will only load the layers with specified names.
 * Blacklisting excludes the layers with specified names from loading.
 * Both filters have their own sets of methods and can be active either on their own or together.
-* Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata) method.
+* Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined) method.
 
 ## 📍 Whitelist
 #### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
