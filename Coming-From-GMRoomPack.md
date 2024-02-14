@@ -7,8 +7,8 @@
 | Topic  | GMRoomLoader | GMRoomPack |
 | --- | --- | --- |
 | Pricing  | Free  | Paid - $4.95 |
-| Setup | No external tools or additional in-engine resources | Requires a helper app and a blank object to run | 
-| Instance Variable Definitions &<br>Creation Code | Supports natively | Requires an external interpreter to execute | 
+| Setup | No external tools or additional in-engine resources. | Requires a helper app and a blank object to run. | 
+| Instance Variable Definitions &<br>Creation Code | Supported natively. | Requires an external interpreter to execute. | 
 
 ...
 
