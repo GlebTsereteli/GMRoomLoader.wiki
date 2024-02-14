@@ -4,6 +4,12 @@
 [THIS PAGE IS WIP, MORE INFO COMING SOON](https://youtu.be/hvL1339luv0?si=Hz2ozLWEMpDk4563)
 
 # 🆚 Key Differences
+| Topic  | GMRoomLoader | GMRoomPack |
+| --- | --- | --- |
+| Pricing  | Free  | Paid - $4.95 |
+| Setup | No external tools or additional in-engine resources | Requires a helper app and a blank object to run | 
+| Instance Variable Definitions &<br>Creation Code | Supports natively | Requires an external interpreter to execute | 
+
 ...
 
 # 📜 Dictionary
