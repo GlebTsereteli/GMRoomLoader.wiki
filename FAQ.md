@@ -16,27 +16,4 @@ It does! [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Lang
 
 ---
 
-### 📍 What is this `thing.a().b().c()...` syntax I'm seeing in some of the examples? How does that work?
-That is a [Fluent Interface](https://en.wikipedia.org/wiki/Fluent_interface) - a design pattern that allows chaining methods by returning [self](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Instance_Keywords.htm#:~:text=issues%20later%20on.-,self,-Keyword) from each. Here's a quick example:
-```js
-// Simple class with 3 self-returning methods:
-function Class() constructor {
-    static a = function() {
-        // ...
-        return self;	
-    };
-    static b = function() {
-        // ...
-        return self;
-    };
-    static c = function() {
-        // ...
-        return self;
-    };
-}
-
-// .a(), .b() and .c() all return self, meaning class ends up holding the struct reference created by new Class():
-class = new Class().a().b().c(); 
-}
-```
 
