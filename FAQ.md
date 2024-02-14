@@ -14,6 +14,4 @@ It does! [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Lang
 | 3  | Create event | Variable Definitions |
 | 4  | Creation Code | Creation Code |
 
----
-
 
