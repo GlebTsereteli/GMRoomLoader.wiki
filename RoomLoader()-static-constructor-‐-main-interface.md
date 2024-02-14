@@ -212,8 +212,16 @@ instances = RoomLoader.load_instances_depth(rm_level_castle, room_width, 0, 250,
 In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag), GMRoomLoader supports layer-based filtering via whitelisting/blacklisting.
 * Whitelisting will only load the layers with specified names.
 * Blacklisting excludes the layers with specified names from loading.
-* Both filters have their own sets of methods and can be active either on their own or together.
-* Filtering only applies to [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined) method.
+* Both filters have their own sets of methods and can be active either on their own or together. For example:
+```js
+RoomLoader
+    .layer_whitelist_add("trees", "rocks", "grass") // Whitelists "trees", "rocks" and "grass" layer names. Only these layers will be loaded.
+    .layer_blacklist_add("rocks") // Blacklists the "rocks" layer name. Only "trees" and "grass" layers will be loaded.
+    .load(...); // Load...
+```
+* Filtering only applies to the main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined) method.
+* The following methods should be called prior to [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined) for them to take effect.
+* Filters are managed entirely by the user and are not reset after loading.
 
 ## 📍 Whitelist
 #### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
