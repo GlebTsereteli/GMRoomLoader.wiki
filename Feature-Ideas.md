@@ -6,7 +6,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Feature Ideas
 * Logging and throwing errors.
 * [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) - layer getters.
-* Alternative instance Variable Definitions execution order tied to config macro.
+* Alternative Instance Variable Definitions execution order tied to config macro.
   * Post-Create - faster.
   * Pre-Create - slower.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
