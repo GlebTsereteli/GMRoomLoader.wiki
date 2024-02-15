@@ -10,6 +10,7 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
 # 📋 Methods
 
 * [Getters](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#%E2%84%B9%EF%B8%8F-getters)
+    * [.get_layers()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-get_layers---arrayidlayer)
     * [.get_instances()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-get_instances---arrayidinstance)
     * [.get_tilemap(layer_name)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-get_tilemaplayer_name---idtilemap-or-undefined)
     * [.get_tilemaps()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-get_tilemaps---arrayidtilemap)
