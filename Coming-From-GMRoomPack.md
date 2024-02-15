@@ -1,4 +1,4 @@
-# Overiview
+•# Overiview
 [GMRoomPack](https://yellowafterlife.itch.io/gmroompack) is a paid asset created by [YellowAfterLife](https://twitter.com/YellowAfterlife). It used to be the only way to load GameMaker rooms at runtime before the introduction of [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm) in [2023.11](https://gamemaker.io/en/blog/release-2023-11#:~:text=room_get_info()%20packs%20all%20information%20about%20a%20room%20into%20a%20struct.).
 
 [THIS PAGE IS WIP, MORE INFO COMING SOON](https://youtu.be/hvL1339luv0?si=Hz2ozLWEMpDk4563)
@@ -7,7 +7,7 @@
 | Topic  | GMRoomLoader | GMRoomPack |
 | --- | --- | --- |
 | Pricing  | Free  | Paid - $4.95 |
-| Setup Requirements | No external tools. | Helper CLI program to parse room .yy files and store data for future loading. | 
+| Setup Requirements | No external tools. | • Helper CLI program to parse room .yy files and store data for future loading.<br>• Blank object to imitate instance pre-create. | 
 | Variable Definitions<br>Creation Code | Supported natively. | Requires an interpreter to execute. |
 
 
