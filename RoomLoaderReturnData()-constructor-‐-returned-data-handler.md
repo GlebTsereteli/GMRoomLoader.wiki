@@ -10,6 +10,7 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
 # 📋 Methods
 
 * [Getters](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#%E2%84%B9%EF%B8%8F-getters)
+    * [.get_layer(name)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-get_layername---idlayer-or-undefined)
     * [.get_layers()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-get_layers---arrayidlayer)
     * [.get_instances()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-get_instances---arrayidinstance)
     * [.get_tilemap(layer_name)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-get_tilemaplayer_name---idtilemap-or-undefined)
@@ -38,7 +39,7 @@ This section covers two ways to retrieve created element IDs:
 > Use Instance Creation Code to target specific created instances using your own custom logic.
 
 #### 🔶 `.get_layer(name)` -> [Id.Layer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/General_Layer_Functions/layer_get_id.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Returns the created Layer ID matching the given layer name, or `undefined` if not found.
+Returns the created Layer ID matching the given name, or `undefined` if not found.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to search for. |
