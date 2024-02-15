@@ -5,7 +5,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 # Feature Ideas
 * Logging and throwing errors.
-* [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) - layer getters.
 * GameMaker-like Instance execution order.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
 * Demo: multiple examples with ImGui controls and info.
