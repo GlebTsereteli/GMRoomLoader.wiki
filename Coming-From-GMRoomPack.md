@@ -7,8 +7,8 @@
 | Topic  | GMRoomLoader | GMRoomPack |
 | --- | --- | --- |
 | Pricing  | Free  | Paid - $4.95 |
-| Setup Requirements | No external tools. | • Helper CLI program to parse room .yy files and store data for future loading.<br>• Blank object to imitate instance pre-create. | 
-| Variable Definitions<br>Creation Code | Supported natively. | Requires an interpreter to execute. |
+| Setup Requirements | No external tools | • Helper CLI program to parse room .yy files and store data for future loading.<br>• Blank object to imitate instance pre-create | 
+| Variable Definitions<br>Creation Code | Supported natively | Requires an interpreter to execute |
 
 
 ...
