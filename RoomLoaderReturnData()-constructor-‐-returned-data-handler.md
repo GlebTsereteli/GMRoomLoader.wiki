@@ -37,6 +37,21 @@ This section covers two ways to retrieve created element IDs:
 > [!TIP]
 > Use Instance Creation Code to target specific created instances using your own custom logic.
 
+#### 🔶 `.get_layer(name)` -> [Id.Layer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/General_Layer_Functions/layer_get_id.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+Returns the created Layer ID matching the given layer name, or `undefined` if not found.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to search for. |
+
+#### Example
+```js
+// Gets the created "clouds" layer ID and changes its horizontal speed:
+var _clouds_layer = data.get_layer("clouds");
+if (_clouds_layer != undefined) {
+    layer_hspeed(_clouds_layer, 7);
+}
+```
+
 #### 🔶 `.get_layers()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Layer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/General_Layer_Functions/layer_get_id.htm)>
 Returns an array of created Layers.
 
