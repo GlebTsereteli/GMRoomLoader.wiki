@@ -36,12 +36,25 @@ This section covers two ways to retrieve created element IDs:
 > [!TIP]
 > Use Instance Creation Code to target specific created instances using your own custom logic.
 
-#### 🔶 `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
-Returns an array of all created Instance IDs.
+#### 🔶 `.get_layers()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Layer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/General_Layer_Functions/layer_get_id.htm)>
+Returns an array of created Layers.
 
 #### Example
 ```js
-// Gets an array of all created Instance IDs and targets a random one:
+// Gets an array of created Layers and randomly toggles each one's visibility:
+array_foreach(data.get_layers(), function(_layer) {
+    layer_set_visible(_layer, choose(true, false));
+});
+```
+
+---
+
+#### 🔶 `.get_instances()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
+Returns an array of created Instances.
+
+#### Example
+```js
+// Gets an array of created Instances and targets a random one:
 var _instances = data.get_instances();
 var _target = script_execute_ext(choose, _instances);
 ```
@@ -61,11 +74,11 @@ collision_tilemap = (data.get_tilemap("tiles_collision") ?? noone);
 ```
 
 #### 🔶 `.get_tilemaps()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Tilemap](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Tile_Map_Layers/Tile_Map_Layers.htm)>
-Returns an array of all created Tilemap IDs.
+Returns an array of created Tilemaps.
 
 #### Example
 ```js
-// Gets an array of all created Tilemap IDs and targets a random one:
+// Gets an array of created Tilemaps and targets a random one:
 var _tilemaps = data.tilemaps();
 var _target = script_execute_ext(choose, _tilemaps);
 ```
@@ -88,11 +101,11 @@ if (_sprite != undefined) {
 ```
 
 #### 🔶 `.get_sprites()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<`Id.Sprite`>
-Returns an array of all created Sprite IDs.
+Returns an array of created Sprites.
 
 #### Example
 ```js
-// Gets an array of all created Sprite IDs and blends them red:
+// Gets an array of created Sprites and blends them red:
 array_foreach(data.get_sprites(), function(_sprite) {
     layer_sprite_blend(_sprite, c_red);
 });
@@ -118,11 +131,11 @@ if (_smoke_particles != undefined) {
 ```
 
 #### 🔶 `.get_particle_systems()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.ParticleSystem](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Drawing/Particles/Particle_Systems/Particle_Systems.htm)>
-Returns an array of all created Particle System IDs.
+Returns an array of created Particle Systems.
 
 #### Example
 ```js
-// Gets an array of all created Particle System IDs and positions them randomly around the player:
+// Gets an array of created Particle Systems and positions them randomly around the player:
 array_foreach(data.get_particle_systems(), function(_ps) {
     var _offset = irandom_range(32, 96);
     var _angle = irandom(360);
@@ -151,11 +164,11 @@ if (_seq_window != undefined) {
 ```
 
 #### 🔶 `.get_sequences()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Sequence](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sequences/Sequences.htm)>
-Returns an array of all created Sequence IDs.
+Returns an array of created Sequences.
 
 #### Example
 ```js
-// Gets an array of all created Sequence IDs and randomizes their speed scales:
+// Gets an array of created Sequences and randomizes their speed scales:
 array_foreach(data.get_sequences(), function(_sequence) {
     layer_sequence_speedscale(_sequence, random(0.75, 1.25));
 });
@@ -179,11 +192,11 @@ if (_bg_clouds != undefined) {
 ```
 
 #### 🔶 `.get_backgrounds()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Background](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Background_Layers/Background_Layers.htm)>
-Returns an array of all created Background IDs.
+Returns an array of created Backgrounds.
 
 #### Example
 ```js
-// Gets an array of all created Background IDs and randomizes their image indices:
+// Gets an array of created Backgrounds and randomizes their image indices:
 array_foreach(data.get_backgrounds(), function(_bg) {
     var _frames = sprite_get_number(layer_background_get_sprite(_bg));
     layer_background_index(_bg, irandom(_frames - 1));
