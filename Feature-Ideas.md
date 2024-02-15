@@ -4,7 +4,7 @@ The following list of ideas includes features that might or might not be introdu
 If you have a feature you'd like to suggest, please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new) with the `feature request` flag assigned.
 
 # Feature Ideas
-* Logging and throwing errors.
+* Logging.
 * GameMaker-like Instance execution order.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
 * Demo: multiple examples with ImGui controls and info.
