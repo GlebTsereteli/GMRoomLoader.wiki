@@ -13,8 +13,9 @@ Mind your depth! GMRoomLoader creates room layers at the exact depths assigned i
 ---
 
 ### 📍 My rooms have instances with Variable Definitions and Creation Code. Does GMRoomLoader support those?
-It does! [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm) provides both as scripts for GMRoomLoader to use. The execution order follows GameMaker's default and is structured like this:
-1) Room-defined parameters + Variable Definitions (mixed in a single pre-create struct).
-2) Create event.
-3) Creation Code.
-
+It does! [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm) provides both as scripts for GMRoomLoader to use. 
+> [!Note]
+> The execution order follows GameMaker's default and is structured like this:
+> 1) Room-defined parameters + Variable Definitions (mixed in a single pre-create struct).
+> 2) Create event.
+> 3) Creation Code.
