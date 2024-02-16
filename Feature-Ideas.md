@@ -5,7 +5,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 # Feature Ideas
 * Logging.
-* GameMaker-like Instance execution order.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
 * Demo: multiple examples with ImGui controls and info.
 * Filter/Effect layers support.
