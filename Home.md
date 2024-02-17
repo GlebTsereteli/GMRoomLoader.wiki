@@ -13,5 +13,5 @@
 * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration). Configure various GMRoomLoader behaviors.
 
 # Support
-* Found a bug or have a feature request? Please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new).
 * Want to get some help with GMRoomLoader or share something you've made using it? Send a message in the `#gleb__gmroomloader` channel on the [GameMaker Kitchen](https://discord.gg/8krYCqr) Discord server.
+* Found a bug or have a feature request? Please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new).
