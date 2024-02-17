@@ -11,7 +11,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * In-layer Filters/Effects support.
 * `.take_screenshot(room)`. A method to generate room thumbnails at runtime.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
-* Loading rooms mirrored and/or flipped.
+* Loading rooms mirrored/flipped.
 * Loading rooms rotated.
 * Loading rooms over multiple steps.
 
