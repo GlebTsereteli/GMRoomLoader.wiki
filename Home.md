@@ -14,6 +14,4 @@
 
 # Support
 * Found a bug or have a feature request? Please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new).
-* Want to get some help with GMRoomLoader or share something you've made using it? 
-    * Send a message in the `#gleb__gmroomloader` channel on the [GameMaker Kitchen](https://discord.gg/8krYCqr) server.
-    * Tag me or shoot me a DM on [X](https://twitter.com/glebtsereteli).
+* Want to get some help with GMRoomLoader or share something you've made using it? Send a message in the `#gleb__gmroomloader` channel on the [GameMaker Kitchen](https://discord.gg/8krYCqr) server.
