@@ -4,6 +4,3 @@
   * `image_yscale` will be ignored until the Monthly 2024.2 release.
 
 ---
-
-### ⚠️ Instance element data doesn't provide an `alpha` value.
-  * Investigating... 🕵️ 
