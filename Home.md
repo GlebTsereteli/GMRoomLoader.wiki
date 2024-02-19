@@ -1,10 +1,10 @@
 # Getting Started
 1) Download the latest .yymps package from the [Releases](https://github.com/glebtsereteli/GMRoomLoader/releases) page.
 2) Import the package into your project.
-   * Drag'n'drop the `GMRoomLoader v1.2.2.yymps` file into your project.
+   * Drag'n'drop the `GMRoomLoader v1.3.0.yymps` file into your project.
    * OR import it via Tools -> Import Local Package.
 3) You're good to go! Check out the [Quick Setup](https://github.com/glebtsereteli/GMRoomLoader/wiki/Quick-Setup) page to load your first room and read the [Documentation](https://github.com/glebtsereteli/GMRoomLoader/wiki#documentation) below to get familiar with everything GMRoomLoader has to offer.
-4) For more information, check out the [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ), [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues), [Coming from GMRoomPack (WIP)](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) and [Feature Ideas](https://github.com/glebtsereteli/GMRoomLoader/wiki/Feature-Ideas) pages.
+4) For more information, check out the [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ), [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues), [Coming from GMRoomPack (WIP)](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) and [Upcoming Features](https://github.com/glebtsereteli/GMRoomLoader/wiki/Upcoming-Features) pages.
 
 # Documentation
 * [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface). Main interface, handles data and loads rooms.
