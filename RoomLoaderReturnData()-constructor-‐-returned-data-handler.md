@@ -102,7 +102,7 @@ var _target = script_execute_ext(choose, _tilemaps);
 
 ---
 
-#### 🔶 `.get_sprite(name)` -> `Id.Sprite` or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+#### 🔶 `.get_sprite(name)` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Sprite_Layers/layer_sprite_get_id.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Returns the created Sprite ID matching the given name, or `undefined` if not found.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
@@ -117,7 +117,7 @@ if (_sprite != undefined) {
 }
 ```
 
-#### 🔶 `.get_sprites()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<`Id.Sprite`>
+#### 🔶 `.get_sprites()` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Sprite_Layers/layer_sprite_get_id.htm)>
 Returns an array of created Sprites.
 
 #### Example
