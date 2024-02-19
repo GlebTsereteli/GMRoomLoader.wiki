@@ -340,3 +340,22 @@ RoomLoader.layer_blacklist_reset();
 
 # ℹ️ Miscellaneous
 #### 🔶 [COMING IN 1.3.0] `.take_screenshot(room, [origin], [flags])` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Sprite_Layers/layer_sprite_get_id.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
+Takes a screenshot of the given room. Returns a Sprite ID if the data for the given room has previously been initialized, or undefined if it hasn't.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load. |
+| `[origin=ROOMLOADER_DEFAULT_ORIGIN]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_origin) | The origin to load the room at. Follows GameMaker's sprite origin layout. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro.
+| `[flags=ROOMLOADER_DEFAULT_FLAGS]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_FLAG](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag) | The flags to filter the loaded data by. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_FLAGS](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_FLAGS) config macro.
+#### Example
+```js
+// Create event. Take a screenshot of the rm_chunk_easy_01 room with Middle Center origin, only capture Tilemaps and Sprites:
+var _flags = (ROOMLOADER_FLAG.INSTANCES | ROOMLOADER_FLAG.SPRITES);
+screenshot = RoomLoader.take_screenshot(rm_chunk_easy_01, ROOMLOADER_ORIGIN.MIDDLE_CENTER, _flags);
+
+// Draw GUI event. Draw screenshot centered on the screen:
+if (screenshot != undefined) {
+    var _x = (display_get_gui_width() / 2);
+    var _y = (display_get_gui_height() / 2);
+    draw_sprite(screenshot, 0, _x, _y);
+}
+```
