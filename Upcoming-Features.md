@@ -9,7 +9,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Demo: multiple examples with ImGui controls and info.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
-* `.take_screenshot(room)`. A method to generate room thumbnails at runtime.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
 * Loading rooms mirrored/flipped.
 * Loading rooms rotated.
