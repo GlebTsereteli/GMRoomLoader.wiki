@@ -348,7 +348,8 @@ Takes a screenshot of the given room. Returns a Sprite ID if the data for the gi
 | `[flags=ROOMLOADER_FLAG.ALL]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_FLAG](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag) | The flags to filter the drawn elements by. <br>**[Optional].** Defaults to the [ROOMLOADER_FLAG.ALL](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_FLAGS) flags.
 #### Example
 ```js
-// Create event. Take a screenshot of the rm_chunk_easy_01 room with Middle Center origin, only capture Tilemaps and Sprites:
+// Create event. Take a screenshot of the rm_chunk_easy_01 room with Middle Center origin,
+/// only capture Tilemaps and Sprites:
 var _flags = (ROOMLOADER_FLAG.INSTANCES | ROOMLOADER_FLAG.SPRITES);
 screenshot = RoomLoader.take_screenshot(rm_chunk_easy_01, ROOMLOADER_ORIGIN.MIDDLE_CENTER, _flags);
 
