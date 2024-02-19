@@ -32,6 +32,8 @@
         * [.layer_blacklist_remove()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_removelayer_name----structroomloader)
         * [.layer_blacklist_reset()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_reset---structroomloader)
         * [.layer_blacklist_get()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#example-17)
+* Miscellaneous
+    * [COMING IN 1.3.0] .take_screenshot(room, [origin], [flags]) 
 
 # ℹ️ Data Handling
 
@@ -335,3 +337,6 @@ array_foreach(RoomLoader.layer_blacklist_get(), function(_layer_name) {
 });
 RoomLoader.layer_blacklist_reset();
 ```
+
+# ℹ️ Miscellaneous
+#### 🔶 [COMING IN 1.3.0] `.take_screenshot(room, [origin], [flags])` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Sprite_Layers/layer_sprite_get_id.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
