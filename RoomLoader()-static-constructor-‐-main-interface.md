@@ -350,7 +350,7 @@ Takes a screenshot of the given room. Returns a Sprite ID if the data for the gi
 ```js
 // Create event. Take a screenshot of the rm_chunk_easy_01 room with Middle Center origin,
 /// only capture Tilemaps and Sprites:
-var _flags = (ROOMLOADER_FLAG.INSTANCES | ROOMLOADER_FLAG.SPRITES);
+var _flags = (ROOMLOADER_FLAG.TILEMAPS | ROOMLOADER_FLAG.SPRITES);
 screenshot = RoomLoader.take_screenshot(rm_chunk_easy_01, ROOMLOADER_ORIGIN.MIDDLE_CENTER, _flags);
 
 // Draw GUI event. Draw screenshot centered on the screen:
