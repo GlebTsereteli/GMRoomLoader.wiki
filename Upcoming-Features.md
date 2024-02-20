@@ -4,14 +4,20 @@ The following list of ideas includes features that might or might not be introdu
 If you have a feature you'd like to suggest, please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new) with the `feature request` flag assigned.
 
 # Feature Ideas
+
+## Library
 * Logging.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
-* Demo: multiple examples with ImGui controls and info.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
 * Loading rooms mirrored/flipped.
 * Loading rooms rotated.
 * Loading rooms over multiple frames.
+
+## Supporting
+* Demo: multiple examples with ImGui controls and info.
+* Docs: migrate to Docsify or VitePress.
+
 
 
