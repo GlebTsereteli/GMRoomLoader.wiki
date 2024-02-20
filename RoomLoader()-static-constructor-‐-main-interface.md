@@ -342,6 +342,11 @@ RoomLoader.layer_blacklist_reset();
 #### 🔶 `.take_screenshot(room, [origin], [flags])` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Takes a screenshot of the given room. Assigns the given origin to the created sprite and filters the drawn elements by the given flags.
 Returns a Sprite ID if the data for the given room has previously been initialized, or `undefined` if it hasn't.
+
+> [!Warning]
+> Given the initialized data for the given room has been found, this method returns a new sprite created by [sprite_create_from_surface()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm).
+> Make sure to keep track of this sprite and delete it using [sprite_delete()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_delete.htm) when it's no longer needed.
+
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to take a screenshot of. |
