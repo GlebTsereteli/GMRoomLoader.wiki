@@ -344,7 +344,7 @@ Takes a screenshot of the given room. Assigns the given origin to the created sp
 Returns a Sprite ID if the data for the given room has previously been initialized, or `undefined` if it hasn't.
 
 > [!Warning]
-> Given the initialized data for the given room has been found, this method returns a new sprite created by [sprite_create_from_surface()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm).
+> This method returns a new sprite created by [sprite_create_from_surface()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm).
 > Make sure to keep track of this sprite and delete it using [sprite_delete()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_delete.htm) when it's no longer needed.
 
 | Argument | Type | Description |
