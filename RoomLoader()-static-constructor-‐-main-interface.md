@@ -38,10 +38,10 @@
 # ℹ️ Data Handling
 
 ## 📍 Initialization
-The following methods initialize room data to be loaded later.
+The following methods initialize room data to be used for [loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-loading) or [taking screenshots](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-origin-flags---idsprite-or-undefined) later.
 
 > [!IMPORTANT]
-> While GMRoomLoader is designed to be as performant as possible, this part is the most performace-heavy, as it utilizes `room_get_info()` to fetch and process room data for future loading.
+> While GMRoomLoader is designed to be as performant as possible, this part is the most performace-heavy, as it utilizes [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm) to fetch and process room data for future loading.
 > It's best to call these methods _at the very start of your game_, or if you're working with large volumes and need to load/unload data throughout the game - _between levels, hidden behind a transition/loading screen_.
 
 #### 🔶 `.data_init(room, ...)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
