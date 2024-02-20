@@ -3,7 +3,7 @@ The following list of ideas includes features that might or might not be introdu
 
 If you have a feature you'd like to suggest, please open a [New Issue](https://github.com/glebtsereteli/GMRoomLoader/issues/new) with the `feature request` flag assigned.
 
-# Feature Ideas
+# Features
 
 ## Library
 * Logging.
