@@ -355,7 +355,7 @@ Returns a Sprite ID if the data for the given room has previously been initializ
 #### Example
 ```js
 // Create event. Take a screenshot of the rm_chunk_easy_01 room with Middle Center origin,
-/// only capture Tilemaps and Sprites:
+// only capture Tilemaps and Sprites:
 var _flags = (ROOMLOADER_FLAG.TILEMAPS | ROOMLOADER_FLAG.SPRITES);
 screenshot = RoomLoader.take_screenshot(rm_chunk_easy_01, ROOMLOADER_ORIGIN.MIDDLE_CENTER, _flags);
 
