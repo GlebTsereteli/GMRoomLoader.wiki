@@ -8,5 +8,5 @@
   - [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration)
 - [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ)
 - [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues)
-- [Coming from GMRoomPack](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) (WIP)
 - [Upcoming Features](https://github.com/glebtsereteli/GMRoomLoader/wiki/Upcoming-Features)
+- [Coming from GMRoomPack](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) (WIP)
