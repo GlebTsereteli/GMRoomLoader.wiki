@@ -5,6 +5,4 @@
   * Fixed in [2024.2 Beta](https://github.com/YoYoGames/GameMaker-Bugs/milestone/7).
   * `image_yscale` will be ignored until the Monthly 2024.2 release.
 
----
-
 # Fixed
