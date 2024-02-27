@@ -7,7 +7,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 ## Library
 * Logging.
-* Instance config macros: `ROOMLOADER_INSTANCE_USE_ROOM_PARAMS`, `ROOMLOADER_INSTANCE_USE_VARDEFS`, `ROOMLOADER_INSTANCE_RUN_CREATION_CODE`.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
@@ -15,6 +14,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Loading rooms mirrored/flipped.
 * Loading rooms rotated.
 * Loading rooms over multiple frames.
+* `room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing function. Remove all current 
 
 ## Supporting
 * Demo: multiple examples with ImGui controls and info.
