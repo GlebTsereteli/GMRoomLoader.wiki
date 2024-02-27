@@ -7,6 +7,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 ## Library
 * Logging.
+* Instance config macros: `ROOMLOADER_INSTANCE_USE_ROOM_PARAMS`, `ROOMLOADER_INSTANCE_USE_VARDEFS`, `ROOMLOADER_INSTANCE_RUN_CREATION_CODE`.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
