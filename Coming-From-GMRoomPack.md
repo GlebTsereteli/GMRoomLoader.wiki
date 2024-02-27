@@ -16,7 +16,7 @@
 # 📜 Dictionary
 ...
 
-# 📊 Benchmarks
+# 📊 Loading Benchmarks
 <table>
 <thead>
   <tr>
@@ -33,11 +33,25 @@
 </thead>
 <tbody>
   <tr>
-    <td>xxx</td>
-    <td>aaa</td>
-    <td>bbb</td>
-    <td>ccc</td>
-    <td>ddd</td>
+    <td>1000 instances</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>20x20 tilemap, 100% filled</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>20x20 tilemap, 10% filled</td>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
   </tr>
 </tbody>
 </table>
