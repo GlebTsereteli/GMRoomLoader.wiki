@@ -14,7 +14,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Loading rooms mirrored/flipped.
 * Loading rooms rotated.
 * Loading rooms over multiple frames.
-* `.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing function.
+* `.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing function. YAL's idea.
 
 ## Supporting
 * Demo: multiple examples with ImGui controls and info.
