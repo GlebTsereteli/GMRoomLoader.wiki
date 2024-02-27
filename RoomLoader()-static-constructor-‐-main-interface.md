@@ -68,8 +68,8 @@ Initializes data for all rooms in the given array.
 
 #### Example
 ```js
-// Initializes data for all rooms inside the _rooms array:
-var _rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
+// Initializes data for all rooms inside the rooms array:
+rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
 RoomLoader.data_init_array(_rooms);
 ```
 
@@ -114,8 +114,8 @@ Removes data for all (initialized) rooms in the given array.
 
 #### Example
 ```js
-// Removes data for all rooms inside the _rooms array:
-var _rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
+// Removes data for all rooms inside the rooms array:
+rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
 RoomLoader.data_remove_array(_rooms);
 ```
 
