@@ -70,7 +70,7 @@ Initializes data for all rooms in the given array.
 ```js
 // Initializes data for all rooms inside the rooms array:
 rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
-RoomLoader.data_init_array(_rooms);
+RoomLoader.data_init_array(rooms);
 ```
 
 #### 🔶 `.data_init_prefix(prefix)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
@@ -116,7 +116,7 @@ Removes data for all (initialized) rooms in the given array.
 ```js
 // Removes data for all rooms inside the rooms array:
 rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
-RoomLoader.data_remove_array(_rooms);
+RoomLoader.data_remove_array(rooms);
 ```
 
 #### 🔶 `.data_remove_prefix(prefix)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
