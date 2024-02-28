@@ -147,6 +147,9 @@ RoomLoader.data_clear();
 # ℹ️ Loading
 The following methods handle the loading of rooms for which the data has been previously initialized.
 
+> [!Important]
+> Loading is only possible for rooms with initialized data. Make sure that data [initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) is performed **before** utilizing the following functions.
+
 #### 🔶 `.load(room, x, y, [origin=ROOMLOADER_DEFAULT_ORIGIN], [flags=ROOMLOADER_DEFAULT_FLAGS])` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Loads the given room at the given coordinates and [origin] filtered by the given [flags]. Returns an instance of the [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) constructor used for further processing or `undefined` if the data for the given room hasn't been initialized.
 | Argument | Type | Description |
