@@ -152,8 +152,9 @@ The following methods handle room loading.
 
 #### 🔶 `.load(room, x, y, [origin=ROOMLOADER_DEFAULT_ORIGIN], [flags=ROOMLOADER_DEFAULT_FLAGS])` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Loads the given room at the given coordinates and [origin] filtered by the given [flags]. Returns an instance of the [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) constructor used for further processing or `undefined` if the data for the given room hasn't been initialized.
+
 | Argument | Type | Description |
-| ------------- | ------------- | ------------- |
+| --- | --- | --- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load. |
 | `x` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean)  | The X coordinate to load the room at. |
 | `y` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean)  | The Y coordinate to load the room at. |
@@ -174,6 +175,23 @@ RoomLoader.load(rm_level_forest, _x, _y, ROOM_LOADER_ORIGIN.MIDDLE_CENTER);
 var _flags = (ROOM_LOADER_FLAG.SPRITES | ROOM_LOADER_FLAG.TILEMAPS);
 data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOM_LOADER_ORIGIN.BOTTOM_RIGHT, _flags);
 ```
+
+> [!Note]
+> The table below outlines the currenly supported room contents.
+> | Contents | Layer Type | Status | 
+> | --- | --- | --- |
+> | Instances | Instance | ✔️ |
+> | Tilemaps | Tile | ✔️ |
+> | Sprites | Asset | ✔️ |
+> | Particle Systems | Asset | ✔️ |
+> | Sequences | Asset | ✔️ |
+> | Backgrounds | Background | ✔️ |
+> | Filters/Effects | Filter/Effect | ❌ |
+> | In-layer Filters/Effects | Any | ❌ |
+> | Creation Code | - | ✔️ |
+> | Views | - | ❌ |
+> | Physics | - | ❌ |
+> | Display Buffer & Viewport Clearing | - | ❌ |
 
 #### 🔶 `.load_instances_layer(room, x, y, layer, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)> or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Loads the given room's instances at the given coordinates, layer and [origin]. Returns an array of created Instance IDs or `undefined` if the data for the given room hasn't been initialized.
