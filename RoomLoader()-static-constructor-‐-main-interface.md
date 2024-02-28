@@ -187,7 +187,7 @@ data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOM_LOADER_ORI
 > | Sequences | Asset | ✔️ | - | 
 > | Backgrounds | Background | ✔️ | - | 
 > | Filters/Effects | Filter/Effect | ❌ | Planned | 
-> | In-layer Filters/Effects | Any | Planned |
+> | In-layer Filters/Effects | Any | ❌ | Planned |
 > | Creation Code | - | ✔️ | - | 
 > | Views | - | ❌ | Not Planned | 
 > | Physics | - | ❌ | Not Planned | 
