@@ -16,9 +16,13 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Loading rooms over multiple frames.
 * `.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing function. YAL's idea.
 
-## Supporting
-* Demo: multiple examples with ImGui controls and info.
-* Docs: migrate to VitePress.
+## Demo
+* Multiple examples with ImGui controls and info.
+
+## Docs
+* Migrate to VitePress.
+* Mention what's currently loaded by [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined) method.
+* Short description for biwsise flags.
 
 
 
