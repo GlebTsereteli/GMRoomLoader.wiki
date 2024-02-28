@@ -178,20 +178,20 @@ data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOM_LOADER_ORI
 
 > [!Note]
 > The table below outlines the currenly supported room contents.
-> | Contents | Layer Type | Status | 
-> | --- | --- | --- |
-> | Instances | Instance | ✔️ |
-> | Tilemaps | Tile | ✔️ |
-> | Sprites | Asset | ✔️ |
-> | Particle Systems | Asset | ✔️ |
-> | Sequences | Asset | ✔️ |
-> | Backgrounds | Background | ✔️ |
-> | Filters/Effects | Filter/Effect | ❌ |
-> | In-layer Filters/Effects | Any | ❌ |
-> | Creation Code | - | ✔️ |
-> | Views | - | ❌ |
-> | Physics | - | ❌ |
-> | Display Buffer & Viewport Clearing | - | ❌ |
+> | Contents | Layer Type | Status | Notes | 
+> | --- | --- | --- | --- |
+> | Instances | Instance | ✔️ | - | 
+> | Tilemaps | Tile | ✔️ | - | 
+> | Sprites | Asset | ✔️ | - | 
+> | Particle Systems | Asset | ✔️ | - | 
+> | Sequences | Asset | ✔️ | - | 
+> | Backgrounds | Background | ✔️ | - | 
+> | Filters/Effects | Filter/Effect | ❌ | Planned | 
+> | In-layer Filters/Effects | Any | Planned |
+> | Creation Code | - | ✔️ | - | 
+> | Views | - | ❌ | Not Planned | 
+> | Physics | - | ❌ | Not Planned | 
+> | Display Buffer & Viewport Clearing | - | ❌ | Not Planned |
 
 #### 🔶 `.load_instances_layer(room, x, y, layer, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)> or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
 Loads the given room's instances at the given coordinates, layer and [origin]. Returns an array of created Instance IDs or `undefined` if the data for the given room hasn't been initialized.
