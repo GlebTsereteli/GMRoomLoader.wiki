@@ -145,7 +145,7 @@ RoomLoader.data_clear();
 ---
 
 # ℹ️ Loading
-The following methods handle the loading of rooms for which the data has been previously initialized.
+The following methods handle room loading.
 
 > [!Important]
 > Loading is only possible for rooms with initialized data. Make sure that data [initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) is performed **before** utilizing the following functions.
