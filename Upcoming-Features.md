@@ -8,6 +8,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 ## Library
 * Logging.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
+* `.load_tilemap_merged(room, x, y, layer_name, existing_layer_name)` method for loading tilemaps and merging them into existing Tile layers.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
@@ -21,7 +22,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 ## Docs
 * Migrate to VitePress.
-* Mention what's currently loaded by [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined) method.
 * Short description for biwsise flags.
 
 
