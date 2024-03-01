@@ -17,6 +17,8 @@
         * [.data_remove_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_remove_arrayrooms---structroomloader)
         * [.data_remove_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_remove_prefixprefix---structroomloader)
         * [.data_clear()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_clear---structroomloader)
+    * [Miscellaneous](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-miscellaneous)
+        * .data_is_initialized(room)
 * [Loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-loading)
     * [.load(room, x, y, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined)
     * [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance-or-undefined)
@@ -139,6 +141,7 @@ Removes all initialized room data.
 
 #### Example
 ```js
+// Clears all previously initialized room data:
 RoomLoader.data_clear();
 ```
 
@@ -146,7 +149,7 @@ RoomLoader.data_clear();
 
 ## 📍 Miscellaneous
 
-#### 🔶 `.data_is_initialized(room)` -> 
+#### 🔶 `.data_is_initialized(room)` -> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Real%20Numbers-,Boolean,-Strings)
 Checks whether the data for the given room is initialized (returns `true`) or not (return `false`).
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
