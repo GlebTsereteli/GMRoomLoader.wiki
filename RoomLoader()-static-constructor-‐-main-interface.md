@@ -144,6 +144,23 @@ RoomLoader.data_clear();
 
 ---
 
+## 📍 Miscellaneous
+
+#### 🔶 `.data_is_initialized(room)` -> 
+Checks whether the data for the given room is initialized (returns `true`) or not (return `false`).
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to check. |
+
+#### Example
+```js
+if (RoomLoader.data_is_initialized(rm_level_tower)) {
+    // Yay, the data for rm_level_tower is initialized!
+}
+```
+
+---
+
 # ℹ️ Loading
 The following methods handle room loading.
 
