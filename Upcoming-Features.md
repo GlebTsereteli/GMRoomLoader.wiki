@@ -6,8 +6,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
-* Throwing errors.
-* `.data_is_initialized(room)`.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
 * `.load_tilemap_into(room, x, y, layer_name, existing_layer_name)` method for loading tilemaps and merging them into existing Tile layers.
 * Filter/Effect layers support.
