@@ -9,7 +9,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Throwing errors.
 * `.data_is_initialized(room)`.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
-* `.load_tilemap_merged(room, x, y, layer_name, existing_layer_name)` method for loading tilemaps and merging them into existing Tile layers.
+* `.load_tilemap_into(room, x, y, layer_name, existing_layer_name)` method for loading tilemaps and merging them into existing Tile layers.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
