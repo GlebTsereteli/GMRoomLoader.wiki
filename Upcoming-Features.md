@@ -22,8 +22,5 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Multiple examples with ImGui controls and info.
 
 ## Docs
-* Migrate to VitePress.
+* Migrate to [VitePress](https://vitepress.dev/).
 * Short description for biwsise flags.
-
-
-
