@@ -13,7 +13,9 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
 * Loading rooms mirrored/flipped.
 * Loading rooms rotated.
-* Loading rooms over multiple frames.
+* Loading rooms over time.
+    * `.load_over_time()` - spread layer loading over multiple frames.
+    * `.load_instances_depth/layer_over_time()` - spread instance loading over multiple frames.
 * `.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing function. YAL's idea.
 
 ## Demo
