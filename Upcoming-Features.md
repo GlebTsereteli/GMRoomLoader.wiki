@@ -6,7 +6,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
-* Screenshotting Additions.
+* Screenshotting additions.
     * Respect layer filters.
     * Optional `[scale = 1]` argument.
 * Toggleable benchmark logging.
