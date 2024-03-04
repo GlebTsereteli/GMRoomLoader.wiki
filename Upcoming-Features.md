@@ -6,6 +6,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
+* .data_init_tag().
 * Screenshotting additions.
     * Respect layer filters.
     * Optional `[scale = 1]` argument.
