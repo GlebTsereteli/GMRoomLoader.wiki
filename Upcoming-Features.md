@@ -14,7 +14,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
     * Optional `[scale = 1]` argument.
 * Toggleable benchmark logging.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
-* `.load_tilemap_into(room, x, y, layer_name, existing_layer)` method for loading tilemaps and merging them into existing Tile layers.
+* `.load_tilemap_into(room, x, y, layer_name, host_layer, host_tilemap)` method for loading tilemaps and merging them into existing Tile layers.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
