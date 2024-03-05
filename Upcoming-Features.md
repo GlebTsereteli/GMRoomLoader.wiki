@@ -25,7 +25,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
     * Instances.
         * `load_instances_<layer/depth>_overnframes()`.
         * `load_instances_<layer/depth>_nperframe()`.
-* `.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing function. YAL's idea.
+* `.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing. YAL's idea.
 
 ## Demo
 * Multiple examples with ImGui controls and info.
