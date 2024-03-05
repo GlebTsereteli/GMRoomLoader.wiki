@@ -6,7 +6,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
-* Initialization checks:
+* Initialization checks.
     * Whether the given room exists.
     * Whether the data for the given room is already initialized.
 * Screenshotting additions.
