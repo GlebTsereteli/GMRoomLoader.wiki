@@ -29,6 +29,10 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 ## Demo
 * Multiple examples with ImGui controls and info.
+* Examples.
+    * Procedural generation.
+    * UI layouts.
+    * Level selection.
 
 ## Docs
 * Migrate to [VitePress](https://vitepress.dev/).
