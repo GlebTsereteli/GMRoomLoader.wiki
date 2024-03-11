@@ -192,7 +192,7 @@ RoomLoader.load(rm_level_forest, _x, _y, ROOM_LOADER_ORIGIN.MIDDLE_CENTER);
 
 // Loads rm_level_cliffs's Sprites and Tilemaps at the bottom-right corner of the room
 // and stores the returned instance of RoomLoaderReturnData in a variable to be cleaned up later:
-var _flags = (ROOM_LOADER_FLAG.SPRITES | ROOM_LOADER_FLAG.TILEMAPS);
+var _flags = (ROOMLOADER_FLAG.SPRITES | ROOMLOADER_FLAG.TILEMAPS);
 data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOM_LOADER_ORIGIN.BOTTOM_RIGHT, _flags);
 ```
 
