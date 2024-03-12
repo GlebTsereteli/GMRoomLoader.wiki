@@ -4,6 +4,8 @@
 3) You're all set!
 > [!Important]
 > If you've changed any config macros in the `RoomLoaderConfig` script, make sure to copy its contents before deleting the `GMRoomLoader` folder and paste them back in after importing the new version.
+> 
+> Also keep in mind - the config setup might change between versions, so make sure to pay attention to the release notes.
 
 ---
 
