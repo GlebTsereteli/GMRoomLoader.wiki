@@ -12,7 +12,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * `.data_get_width(room)`, `.data_get_height(room)`.
 * `.load_tilemap_into(room, x, y, layer_name, host_layer, host_tilemap)` method for loading tilemaps and merging them into existing Tile layers.
 * Loading rooms over time.
-    * `.load_over_time()` - spread layer loading over multiple frames.
+    * `.load_over_time()` - spread layer loading across multiple frames.
     * Instances.
         * `load_instances_<layer/depth>_overnframes()`.
         * `load_instances_<layer/depth>_nperframe()`.
