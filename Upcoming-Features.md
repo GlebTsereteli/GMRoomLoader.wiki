@@ -10,7 +10,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
     * Respect layer filters.
     * Optional `[scale = 1]` argument.
 * `.data_get_width(room)`, `.data_get_height(room)`.
-* Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without bitwise math.
 * `.load_tilemap_into(room, x, y, layer_name, host_layer, host_tilemap)` method for loading tilemaps and merging them into existing Tile layers.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
@@ -22,6 +21,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
     * Instances.
         * `load_instances_<layer/depth>_overnframes()`.
         * `load_instances_<layer/depth>_nperframe()`.
+* Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without using bitwise operators.
 * `.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing. YAL's idea.
 
 ## Demo
