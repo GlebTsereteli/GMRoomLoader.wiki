@@ -16,6 +16,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
     * Instances.
         * `load_instances_<layer/depth>_overnframes()`.
         * `load_instances_<layer/depth>_nperframe()`.
+* Change origins from fixed enums to `0-1` percentage floats for each axis.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
 * Loading rooms mirrored/flipped.
