@@ -6,17 +6,19 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
+* `.data_init_tag(_tag)`.
+* Room Text support, starting 2024.6 Monthly.
 * Screenshotting additions.
     * Respect layer filters.
     * Optional `[scale = 1]` argument.
-* `.data_get_width(room)`, `.data_get_height(room)`.
+* `RoomLoader.data_get_width(room)`, `RoomLoader.data_get_height(room)`.
 * Option to merge loaded tile layers with existing layers for `RoomLoader.load()`. On a config, default to `false`.
 * `.load_tilemap_into(room, x, y, layer_name, host_layer, host_tilemap)` method for loading tilemaps and merging them into existing Tile layers.
 * Loading rooms over time.
-    * `.load_over_time()` - spread layer loading across multiple frames.
+    * `RoomLoader.load_over_time()` - spread layer loading across multiple frames.
     * Instances.
-        * `load_instances_<layer/depth>_overnframes()`.
-        * `load_instances_<layer/depth>_nperframe()`.
+        * `RoomLoader.load_instances_<layer/depth>_overnframes()`.
+        * `RoomLoader.load_instances_<layer/depth>_nperframe()`.
 * Change origins from fixed enums to `0-1` percentage floats for each axis.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
@@ -24,7 +26,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Loading rooms rotated.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
 * Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without using bitwise operators.
-* `.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing. YAL's idea.
+* `RoomLoader.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing. YAL's idea.
 
 ## Demo
 * Multiple examples with ImGui controls and info.
