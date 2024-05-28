@@ -171,7 +171,7 @@ The following methods handle room loading.
 > Loading is only possible for rooms with initialized data. Make sure that data [initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) is performed **before** utilizing the following functions.
 
 #### 🔶 `.load(room, x, y, [origin=ROOMLOADER_DEFAULT_ORIGIN], [flags=ROOMLOADER_DEFAULT_FLAGS])` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler)
-Loads the given room at the given coordinates and [origin] filtered by the given [flags]. Returns an instance of the [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) constructor.
+Loads the given room at the given coordinates and [origin], filtered by the given [flags]. Returns an instance of the [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) constructor.
 
 | Argument | Type | Description |
 | --- | --- | --- |
