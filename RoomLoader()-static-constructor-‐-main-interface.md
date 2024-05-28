@@ -78,7 +78,7 @@ rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
 RoomLoader.data_init_array(rooms);
 ```
 
-#### 🔶 `.data_init_prefix(prefix)` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)<Asset.GMRoom>(https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm)
+#### 🔶 `.data_init_prefix(prefix)` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm)>
 Initializes data for all rooms starting with the given prefix, returns an array of found rooms.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
