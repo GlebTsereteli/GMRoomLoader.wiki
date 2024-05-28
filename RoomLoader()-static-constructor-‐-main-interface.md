@@ -78,16 +78,16 @@ rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
 RoomLoader.data_init_array(rooms);
 ```
 
-#### 🔶 `.data_init_prefix(prefix)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm)
-Initializes data for all rooms starting with the given prefix, returns an array of filtered rooms.
+#### 🔶 `.data_init_prefix(prefix)` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm)
+Initializes data for all rooms starting with the given prefix, returns an array of found rooms.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `prefix` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)  | The prefix to filter rooms with. |
 
 #### Example
 ```js
-// Initializes data for all rooms starting with "rm_level_":
-RoomLoader.data_init_prefix("rm_level_");
+// Initializes data for all rooms starting with "rm_level_" and stores found rooms in a variable:
+rooms = RoomLoader.data_init_prefix("rm_level_");
 ```
 
 ---
