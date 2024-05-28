@@ -78,8 +78,8 @@ rooms = [rm_level_cabin, rm_level_alley, rm_level_beach];
 RoomLoader.data_init_array(rooms);
 ```
 
-#### 🔶 `.data_init_prefix(prefix)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
-Fetches all room IDs in the project and initializes data for all rooms starting with the given prefix. Room IDs are fetched once and stored in a static variable inside the method.
+#### 🔶 `.data_init_prefix(prefix)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm)
+Initializes data for all rooms starting with the given prefix, returns an array of filtered rooms.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `prefix` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)  | The prefix to filter rooms with. |
