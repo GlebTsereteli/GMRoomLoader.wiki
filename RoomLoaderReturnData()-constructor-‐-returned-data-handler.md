@@ -5,7 +5,7 @@ An instance of the `RoomLoaderReturnData` constructor is returned by [RoomLoader
 > [!Important]
 > `RoomLoaderReturnData` is used in the context of storing and handling returned data exclusively and is **not designed to make instances of**.
 
-> `RoomLoaderReturnData` is located in the `RoomLoaderMain` script.
+> `RoomLoaderReturnData` is located in the `RoomLoaderReturnData` script.
 
 # 📋 Methods
 
