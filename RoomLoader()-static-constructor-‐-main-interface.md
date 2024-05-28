@@ -234,7 +234,7 @@ RoomLoader.load_instances_layer(rm_level_castle, some_x, some_y, _layer);
 instances = RoomLoader.load_instances_layer(rm_level_castle, 0, room_height, "Instances", ROOMLOADER_ORIGIN.BOTTOM_LEFT);
 ```
 
-#### 🔶 `.load_instances_depth(room, x, y, depth, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance]
+#### 🔶 `.load_instances_depth(room, x, y, depth, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance]>
 Loads the given room's instances at the given coordinates, depth and [origin]. Returns an array of created Instance IDs.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
