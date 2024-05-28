@@ -30,7 +30,7 @@ RoomLoader.load_instances_layer(rm_boss_spider, _x, _y, "Boss", ROOMLOADER_ORIGI
 ```
 
 ## `ROOMLOADER_FLAG`
-`ROOMLOADER_FLAG` holds bitwise flags used for filtering room elements when [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined)ing rooms. These can be used individually or combined together using the bitwise OR operator.
+`ROOMLOADER_FLAG` holds bitwise flags used for filtering room elements when [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)ing rooms. These can be used individually or combined together using the bitwise OR operator.
 
 ### Members
 | Name  | Description |
