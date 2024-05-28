@@ -170,8 +170,8 @@ The following methods handle room loading.
 > [!Important]
 > Loading is only possible for rooms with initialized data. Make sure that data [initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) is performed **before** utilizing the following functions.
 
-#### 🔶 `.load(room, x, y, [origin=ROOMLOADER_DEFAULT_ORIGIN], [flags=ROOMLOADER_DEFAULT_FLAGS])` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Loads the given room at the given coordinates and [origin] filtered by the given [flags]. Returns an instance of the [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) constructor used for further processing or `undefined` if the data for the given room hasn't been initialized.
+#### 🔶 `.load(room, x, y, [origin=ROOMLOADER_DEFAULT_ORIGIN], [flags=ROOMLOADER_DEFAULT_FLAGS])` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler)
+Loads the given room at the given coordinates and [origin] filtered by the given [flags]. Returns an instance of the [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) constructor.
 
 | Argument | Type | Description |
 | --- | --- | --- |
@@ -213,8 +213,8 @@ data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOMLOADER_ORIG
 > | Physics | - | ❌ | ❌ | 
 > | Display Buffer & Viewport Clearing | - | ❌ | ❌ |
 
-#### 🔶 `.load_instances_layer(room, x, y, layer, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)> or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Loads the given room's instances at the given coordinates, layer and [origin]. Returns an array of created Instance IDs or `undefined` if the data for the given room hasn't been initialized.
+#### 🔶 `.load_instances_layer(room, x, y, layer, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
+Loads the given room's instances at the given coordinates, layer and [origin]. Returns an array of created Instance IDs.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load instances for. |
@@ -234,8 +234,8 @@ RoomLoader.load_instances_layer(rm_level_castle, some_x, some_y, _layer);
 instances = RoomLoader.load_instances_layer(rm_level_castle, 0, room_height, "Instances", ROOMLOADER_ORIGIN.BOTTOM_LEFT);
 ```
 
-#### 🔶 `.load_instances_depth(room, x, y, depth, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)> or [undefined](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Enum-,Undefined,-NaN)
-Loads the given room's instances at the given coordinates, depth and [origin]. Returns an array of created Instance IDs or `undefined` if the data for the given room hasn't been initialized.
+#### 🔶 `.load_instances_depth(room, x, y, depth, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance]
+Loads the given room's instances at the given coordinates, depth and [origin]. Returns an array of created Instance IDs.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load instances for. |
