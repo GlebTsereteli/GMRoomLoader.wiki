@@ -412,7 +412,7 @@ RoomLoader.layer_blacklist_reset();
 Takes a screenshot of the given room. Assigns the given origin to the created sprite and filters the drawn elements by the given flags.
 Returns a Sprite ID.
 
-> [!Warning]
+> [!Important]
 > This method returns a new sprite created by [sprite_create_from_surface()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm).
 > Make sure to keep track of it and delete it using [sprite_delete()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_delete.htm) when it's no longer needed.
 
