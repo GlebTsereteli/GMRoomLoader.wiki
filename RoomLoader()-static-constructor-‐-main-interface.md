@@ -6,6 +6,6 @@
 
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
-## 💥 [Methods]()
-## 📖 [Concepts]()
+## 💥 [Methods](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader-Methods)
+## 📖 [Concepts](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader-Concepts)
 
