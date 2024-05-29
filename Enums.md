@@ -29,9 +29,9 @@ RoomLoader.load(rm_chunk_easy_01, some_x, some_y, some_origin, ROOMLOADER_FLAG.T
 
 // Loads rm_chunk_hard_03's Instances, Sprites and Particle Systems: 
 var _flags = (ROOMLOADER_FLAG.INSTANCES | ROOMLOADER_FLAG.TILEMAPS | ROOMLOADER_FLAG.PARTICLE_SYSTEMS);
-RoomLoader.load(rm_chunk_hard_03, some_x, some_y, some_origin, _flags);
+RoomLoader.load(rm_chunk_hard_03, some_x, some_y, some_xorigin, some_yorigin, _flags);
 
 // Loads rm_chunk_mid_02 with flags set to All BUT Sequences:
 var _flags = (ROOMLOADER_FLAG.ALL & ~ROOMLOADER_FLAG.SEQUENCES);
-RoomLoader.load(rm_chunk_mid_02, some_x, some_y, some_origin, _flags);
+RoomLoader.load(rm_chunk_mid_02, some_x, some_y, some_xorigin, some_yorigin, _flags);
 ```
