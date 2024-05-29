@@ -22,9 +22,9 @@
         * [.data_get_width(room)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_get_widthroom---real)
         * [.data_get_height(room)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_get_heightroom---real)
 * [Loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-loading)
-    * [.load(room, x, y, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)
-    * [.load_instances_layer(room, x, y, layer, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
-    * [.load_instances_depth(room, x, y, depth, [origin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
+    * [.load(room, x, y, [xorigin], [yorigin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)
+    * [.load_instances_layer(room, x, y, layer, [xorigin], [yorigin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_layerroom-x-y-layer-originroomloader_default_origin---arrayidinstance)
+    * [.load_instances_depth(room, x, y, depth, [xorigin], [yorigin])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_depthroom-x-y-depth-originroomloader_default_origin---arrayidinstance)
 * [Whitelist/Blacklist Layer Filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-whitelistblacklist-layer-filtering)
     * [Whitelist](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-whitelist)
         * [.layer_whitelist_add(layer_name, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_whitelist_addlayer_name----structroomloader)
@@ -37,7 +37,7 @@
         * [.layer_blacklist_reset()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_reset---structroomloader)
         * [.layer_blacklist_get()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#example-17)
 * [Miscellaneous](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-miscellaneous)
-    * [.take_screenshot(room, [origin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-origin-flags---idsprite)
+    * [.take_screenshot(room, [xorigin], [yorigin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-origin-flags---idsprite)
 
 # ℹ️ Data Handling
 
@@ -194,15 +194,16 @@ The following methods handle room loading.
 > [!Important]
 > Loading is only possible for rooms with initialized data. Make sure that data [initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) is performed **before** utilizing the following functions.
 
-#### 🔶 `.load(room, x, y, [origin=ROOMLOADER_DEFAULT_ORIGIN], [flags=ROOMLOADER_DEFAULT_FLAGS])` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler)
-Loads the given room at the given coordinates and [origin], filtered by the given [flags]. Returns an instance of the [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) constructor.
+#### 🔶 `.load(room, x, y, [xorigin], [yorigin], [flags])` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler)
+Loads the given room at the given coordinates, [xorigin] and [yorigin], filtered by the given [flags]. Returns an instance of the [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) constructor.
 
 | Argument | Type | Description |
 | --- | --- | --- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load. |
 | `x` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean)  | The X coordinate to load the room at. |
 | `y` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean)  | The Y coordinate to load the room at. |
-| `[origin=ROOMLOADER_DEFAULT_ORIGIN]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_origin) | The origin to load the room at. Follows GameMaker's sprite origin layout. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro.
+| `[xorigin=ROOMLOADER_DEFAULT_XORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The x origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_XORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_XORIGIN) config macro.
+| `[yorigin=ROOMLOADER_DEFAULT_YORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The y origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_YORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_YORIGIN) config macro.
 | `[flags=ROOMLOADER_DEFAULT_FLAGS]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_FLAG](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag) | The flags to filter the loaded data by. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_FLAGS](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_FLAGS) config macro.
 #### Example
 ```js
@@ -212,12 +213,12 @@ RoomLoader.load(rm_level_castle, some_x, some_y);
 // Loads rm_level_forest centered in the room: 
 var _x = (room_width / 2);
 var _y = (room_height / 2);
-RoomLoader.load(rm_level_forest, _x, _y, ROOMLOADER_ORIGIN.MIDDLE_CENTER);
+RoomLoader.load(rm_level_forest, _x, _y, 0.5, 0.5);
 
 // Loads rm_level_cliffs's Sprites and Tilemaps at the bottom-right corner of the room
 // and stores the returned instance of RoomLoaderReturnData in a variable to be cleaned up later:
 var _flags = (ROOMLOADER_FLAG.SPRITES | ROOMLOADER_FLAG.TILEMAPS);
-data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOMLOADER_ORIGIN.BOTTOM_RIGHT, _flags);
+data = RoomLoader.load(rm_level_cliffs, room_width, room_height, 1, 1, _flags);
 ```
 
 > [!Note]
@@ -237,15 +238,16 @@ data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOMLOADER_ORIG
 > | Physics | - | ❌ | ❌ | 
 > | Display Buffer & Viewport Clearing | - | ❌ | ❌ |
 
-#### 🔶 `.load_instances_layer(room, x, y, layer, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
-Loads the given room's instances at the given coordinates, layer and [origin]. Returns an array of created Instance IDs.
+#### 🔶 `.load_instances_layer(room, x, y, layer, [xorigin], [yorigin])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
+Loads the given room's instances at the given coordinates, layer, [xorigin] and [yorigin]. Returns an array of created Instance IDs.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load instances for. |
 | `x` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean)  | The X coordinate to load instances at. |
 | `y` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean)  | The Y coordinate to load instances at. |
 | `layer` | [Id.Layer](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/General_Layer_Functions/layer_get_id.htm) or [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The Layer ID (or name) to assign intances to. |
-| `[origin=ROOMLOADER_DEFAULT_ORIGIN]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_origin) | The origin to load instances at. Follows GameMaker's sprite origin layout. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro.
+| `[xorigin=ROOMLOADER_DEFAULT_XORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The x origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_XORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_XORIGIN) config macro.
+| `[yorigin=ROOMLOADER_DEFAULT_YORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The y origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_YORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_YORIGIN) config macro.
 
 #### Example
 ```js
@@ -255,18 +257,19 @@ RoomLoader.load_instances_layer(rm_level_castle, some_x, some_y, _layer);
 
 // Loads rm_level_castle's instances at the bottom-left corner of the room on the "Instances" layer
 // and stores the returned array of instance IDs in a variable:
-instances = RoomLoader.load_instances_layer(rm_level_castle, 0, room_height, "Instances", ROOMLOADER_ORIGIN.BOTTOM_LEFT);
+instances = RoomLoader.load_instances_layer(rm_level_castle, 0, room_height, "Instances", 0, 1);
 ```
 
-#### 🔶 `.load_instances_depth(room, x, y, depth, [origin=ROOMLOADER_DEFAULT_ORIGIN])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
-Loads the given room's instances at the given coordinates, depth and [origin]. Returns an array of created Instance IDs.
+#### 🔶 `.load_instances_depth(room, x, y, depth, [xorigin], [yorigin])` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Id.Instance](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/Instances.htm)>
+Loads the given room's instances at the given coordinates, depth, [xorigin] and [yorigin]. Returns an array of created Instance IDs.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to load instances for. |
 | `x` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean)  | The X coordinate to load instances at. |
 | `y` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean)  | The Y coordinate to load instances at. |
 | `depth` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The depth to create instances at. |
-| `[origin=ROOMLOADER_DEFAULT_ORIGIN]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_origin) | The origin to load instances at. Follows GameMaker's sprite origin layout. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro.
+| `[xorigin=ROOMLOADER_DEFAULT_XORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The x origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_XORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_XORIGIN) config macro.
+| `[yorigin=ROOMLOADER_DEFAULT_YORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The y origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_YORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_YORIGIN) config macro.
 
 #### Example
 ```js
@@ -275,7 +278,7 @@ RoomLoader.load_instances_depth(rm_level_castle, some_x, some_y, -1000);
 
 // Loads rm_level_castle's instances at the top-right corner of the room at depth 250
 // and stores the returned array of instance IDs in a variable:
-instances = RoomLoader.load_instances_depth(rm_level_castle, room_width, 0, 250, ROOMLOADER_ORIGIN.TOP_RIGHT);
+instances = RoomLoader.load_instances_depth(rm_level_castle, room_width, 0, 250, 1, 0);
 ```
 
 ---
