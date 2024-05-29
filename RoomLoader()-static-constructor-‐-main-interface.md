@@ -6,7 +6,10 @@
 
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
+---
+
 # 💥Methods
+
 * [Data Handling](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-data-handling)
     * [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization)
         * [.data_init(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_initroom----structroomloader)
@@ -41,9 +44,9 @@
 
 ---
 
-# ℹ️ Data Handling
+## ℹ️ Data Handling
 
-## 📍 Initialization
+### 📍 Initialization
 The following methods initialize room data to be used for [loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-loading) or [taking screenshots](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-origin-flags---idsprite-or-undefined) later.
 
 > [!Important]
@@ -96,7 +99,7 @@ rooms = RoomLoader.data_init_prefix("rm_level_");
 
 ---
 
-## 📍 Removal
+### 📍 Removal
 Even though the initialized room data doesn't take _too much_ space, you still might want to unload it for rooms that are no longer needed. The following methods follow the [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) structure and remove initialized room data from [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s internal data pool.
 
 #### 🔶 `.data_remove(room, ...)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
@@ -151,7 +154,7 @@ RoomLoader.data_clear();
 
 ---
 
-## 📍 Status & Getters
+### 📍 Status & Getters
 
 #### 🔶 `.data_is_initialized(room)` -> [Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=Real%20Numbers-,Boolean,-Strings)
 Checks whether the data for the given room is initialized (returns `true`) or not (return `false`).
@@ -190,7 +193,7 @@ var _height = RoomLoader.data_get_height(rm_level_dungeon);
 
 ---
 
-# ℹ️ Loading
+## ℹ️ Loading
 The following methods handle room loading.
 
 > [!Important]
@@ -285,7 +288,7 @@ instances = RoomLoader.load_instances_depth(rm_level_castle, room_width, 0, 250,
 
 ---
 
-# ℹ️ Whitelist/Blacklist Layer Filtering
+## ℹ️ Whitelist/Blacklist Layer Filtering
 In addition to [bitwise flag filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag), GMRoomLoader supports layer-based filtering via whitelisting/blacklisting.
 * Whitelisting will only load the layers with specified names.
 * Blacklisting excludes the layers with specified names from loading.
@@ -301,7 +304,7 @@ RoomLoader
 > * Filters are managed entirely by the user and are not reset automatically after loading.
 > * The following methods should be called prior to [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)/[.take_screenshot()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-origin-flags---idsprite) for them to take effect.
 
-## 📍 Whitelist
+### 📍 Whitelist
 #### 🔶 `.layer_whitelist_add(layer_name, ...)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
 Adds all given layer names to the Whitelist filter.
 | Argument | Type | Description |
@@ -357,7 +360,7 @@ RoomLoader.layer_whitelist_reset();
 
 ---
 
-## 📍 Blacklist
+### 📍 Blacklist
 
 #### 🔶 `.layer_blacklist_add(layer_name, ...)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
 Adds all given layer names to the Blacklist filter.
@@ -412,7 +415,7 @@ array_foreach(RoomLoader.layer_blacklist_get(), function(_layer_name) {
 RoomLoader.layer_blacklist_reset();
 ```
 
-# ℹ️ Miscellaneous
+## ℹ️ Miscellaneous
 #### 🔶 `.take_screenshot(room, [xorigin], [yorigin], [flags])` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm)
 Takes a screenshot of the given room. Assigns the given origin to the created sprite and filters the drawn elements by the given flags.
 Returns a Sprite ID.
