@@ -444,3 +444,5 @@ if (screenshot != undefined) {
     draw_sprite(screenshot, 0, _x, _y);
 }
 ```
+
+# 📚Concepts
