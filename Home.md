@@ -8,8 +8,6 @@
 
 # Documentation
 * [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface). Main interface, handles data and loads rooms.
-    * [Methods]().
-    * [Concepts]().
 * [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler). Stores created elements, provides getters and handles cleanup.
 * [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums). Origin and Flags variations.
 * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration). Configure various GMRoomLoader behaviors.
