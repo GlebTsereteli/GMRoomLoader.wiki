@@ -221,7 +221,7 @@ data = RoomLoader.load(rm_level_cliffs, room_width, room_height, ROOMLOADER_ORIG
 ```
 
 > [!Note]
-> The table below outlines the currenly supported room contents.
+> The table below outlines the currently supported room contents.
 > | Contents | Layer Type | Implemented | Planned| 
 > | --- | --- | --- | --- |
 > | Instances | Instance | ✔️ | ✔️ | 
