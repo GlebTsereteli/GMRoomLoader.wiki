@@ -37,7 +37,7 @@
         * [.layer_blacklist_reset()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_reset---structroomloader)
         * [.layer_blacklist_get()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#example-17)
 * [Miscellaneous](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-miscellaneous)
-    * [.take_screenshot(room, [xorigin], [yorigin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-origin-flags---idsprite)
+    * [.take_screenshot(room, [xorigin], [yorigin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-xorigin-yorigin-flags---idsprite)
 
 # ℹ️ Data Handling
 
