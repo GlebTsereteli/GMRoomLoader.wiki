@@ -5,30 +5,6 @@
 
 # Enums
 
-## `ROOMLOADER_ORIGIN`
-`ROOMLOADER_ORIGIN` dictates the origin to load the given room at. This follows GameMaker's sprite origin layout.
-
-### Members
-| Member | Description|
-| ------------- | ------------- |
-| `TOP_LEFT` | Used by default via the [ROOMLOADER_DEFAULT_ORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_ORIGIN) config macro. |
-| `TOP_CENTER` | - |
-| `TOP_RIGHT` | - |
-| `MIDDLE_LEFT` | - |
-| `MIDDLE_CENTER` | - |
-| `MIDDLE_RIGHT` | - |
-| `BOTTOM_LEFT` | - |
-| `BOTTOM_CENTER` | - |
-| `BOTTOM_RIGHT` | - |
-
-### Example
-```js
-// Loads the Spider boss fight centered in the room on the "Boss" layer:
-var _x = (room_width / 2);
-var _y = (room_height / 2);
-RoomLoader.load_instances_layer(rm_boss_spider, _x, _y, "Boss", ROOMLOADER_ORIGIN.MIDDLE_CENTER);
-```
-
 ## `ROOMLOADER_FLAG`
 `ROOMLOADER_FLAG` holds bitwise flags used for filtering room elements when [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)ing rooms. These can be used individually or combined together using the bitwise OR operator.
 
