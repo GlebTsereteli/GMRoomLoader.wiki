@@ -157,6 +157,18 @@ Removes data for all (initialized) rooms starting with the given prefix.
 RoomLoader.data_remove_prefix("rm_level_");
 ```
 
+#### 🔶 `.data_remove_tag(tag)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
+Removes data for all rooms with the given tag assigned.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `tag` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)  | TThe tag to extract rooms from. |
+
+#### Example
+```js
+// Removes data for all rooms with the "rooms_forest" assigned:
+RoomLoader.data_remove_prefix("rooms_forest");
+```
+
 #### 🔶 `.data_clear()` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
 Removes all initialized room data.
 
