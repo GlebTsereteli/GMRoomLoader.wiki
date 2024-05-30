@@ -8,7 +8,7 @@
 
 ----
 
-# ⚡Methods
+# ⚡ Methods
 
 * [Data Handling](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-data-handling)
     * [Initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization)
@@ -447,9 +447,9 @@ if (screenshot != undefined) {
 
 ---
 
-# 📚Concepts
+# 📚 Concepts
 
-## 💢Origin
+## 💢 Origin
 All [loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-loading) and [screenshotting](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-xorigin-yorigin-flags---idsprite) methods have `[xorigin]` and `[yorigin]` optional arguments that dictate the origin for the target room.
 
 These values are relative and range from 0 (no offset) to 1 (full width/height). Each can be set to any floating point value between 0 and 1 (inclusive).
