@@ -107,7 +107,7 @@ Initializes data for all rooms with the given tag assigned. Returns an array of 
 
 #### Example
 ```js
-// Initializes data for all rooms with the "rooms_dungeon" tag assigned:
+// Initializes data for all rooms with the "rooms_dungeon" tag assigned and stores found rooms in a variable:
 rooms = RoomLoader.data_init_tag("rooms_dungeon");
 ```
 
