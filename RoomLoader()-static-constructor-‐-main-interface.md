@@ -457,7 +457,7 @@ These values are relative and range from 0 (no offset) to 1 (full width/height).
 * `yorigin`: 0 is top, 0.5 is center, 1 is bottom. Defaults to the [ROOMLOADER_DEFAULT_YORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_YORIGIN) config macro.
 
 ### Examples
-```gml
+```js
 // Load rm_chunk_easy_01 at the bottom right corner of the room:
 RoomLoader.load(rm_chunk_easy_01, room_width, room_height, 1, 1);
 
