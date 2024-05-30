@@ -15,10 +15,12 @@
         * [.data_init(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_initroom----structroomloader)
         * [.data_init_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_init_arrayrooms---structroomloader)
         * [.data_init_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_init_prefixprefix---arrayassetgmroom)
+        * [.data_init_tag(tag)]()
     * [Removal](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-removal)
         * [.data_remove(room, ...)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_removeroom----structroomloader)
         * [.data_remove_array(rooms)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_remove_arrayrooms---structroomloader)
         * [.data_remove_prefix(prefix)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_remove_prefixprefix---structroomloader)
+        * [.data_remove_tag(tag)]()
         * [.data_clear()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_clear---structroomloader)
     * [Status & Getters](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-miscellaneous)
         * [.data_is_initialized(room)](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-data_is_initializedroom---boolean)
@@ -86,7 +88,7 @@ RoomLoader.data_init_array(rooms);
 ```
 
 #### 🔶 `.data_init_prefix(prefix)` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm)>
-Initializes data for all rooms starting with the given prefix, returns an array of found rooms.
+Initializes data for all rooms starting with the given prefix. Returns an array of found rooms.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `prefix` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)  | The prefix to filter rooms with. |
@@ -95,6 +97,18 @@ Initializes data for all rooms starting with the given prefix, returns an array 
 ```js
 // Initializes data for all rooms starting with "rm_level_" and stores found rooms in a variable:
 rooms = RoomLoader.data_init_prefix("rm_level_");
+```
+
+#### 🔶 `.data_init_tag(tag)` -> [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)<[Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm)>
+Initializes data for all rooms with the given tag assigned. Returns an array of found rooms.
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `tag` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)  | The tag to extract rooms from. |
+
+#### Example
+```js
+// Initializes data for all rooms with the "rooms_dungeon" tag assigned:
+rooms = RoomLoader.data_init_tag("rooms_dungeon");
 ```
 
 ---
