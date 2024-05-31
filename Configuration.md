@@ -1,6 +1,6 @@
 # Description
 
-The following config macros can be used to customize various `RoomLoader` behaviors.
+The following config macros can be used to customize various [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface) behaviors.
 > Config Macros are located in the `RoomLoaderConfig` script.
 
 # Macros
