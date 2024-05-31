@@ -484,9 +484,9 @@ These values are relative and range from 0 (no offset) to 1 (full width/height).
 
 ### Examples
 ```js
-// Load rm_chunk_easy_01 at the bottom right corner of the room:
+// Loads rm_chunk_easy_01 at the bottom right corner of the room:
 RoomLoader.load(rm_chunk_easy_01, room_width, room_height, 1, 1);
 
-// Take a screenshot of rm_level_cliffs with a centered origin:
+// Takes a screenshot of rm_level_cliffs with a centered origin:
 screenshot = RoomLoader.take_screenshot(rm_level_cliffs, 0.5, 0.5);
 ```
