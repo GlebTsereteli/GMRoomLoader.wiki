@@ -6,7 +6,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
-* `RoomLoader.data_init_tag(tag)`.
 * [RoomLoader.take_screenshot()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-origin-flags---idsprite).
     * Make all arguments optional.
     * Scaling.
