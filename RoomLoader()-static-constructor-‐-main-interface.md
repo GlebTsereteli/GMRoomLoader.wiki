@@ -41,7 +41,7 @@
         * [.layer_blacklist_remove()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_removelayer_name----structroomloader)
         * [.layer_blacklist_reset()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_reset---structroomloader)
         * [.layer_blacklist_get()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#example-17)
-* [Miscellaneous](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-miscellaneous)
+* [Taking Screenshots](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-miscellaneous)
     * [.take_screenshot(room, [xorigin], [yorigin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-xorigin-yorigin-flags---idsprite)
 
 ---
@@ -441,14 +441,15 @@ array_foreach(RoomLoader.layer_blacklist_get(), function(_layer_name) {
 RoomLoader.layer_blacklist_reset();
 ```
 
-## ℹ️ Miscellaneous
+## ℹ️ Taking Screenshots
+
+> [!Important]
+> The following methods return new sprite created by [sprite_create_from_surface()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm).
+> Make sure to keep track of them and delete them using [sprite_delete()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_delete.htm) when they're no longer needed.
+
 #### 🔶 `.take_screenshot(room, [xorigin], [yorigin], [flags])` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm)
 Takes a screenshot of the given room. Assigns the given origin to the created sprite and filters the drawn elements by the given flags.
 Returns a Sprite ID.
-
-> [!Important]
-> This method returns a new sprite created by [sprite_create_from_surface()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm).
-> Make sure to keep track of it and delete it using [sprite_delete()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_delete.htm) when it's no longer needed.
 
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
