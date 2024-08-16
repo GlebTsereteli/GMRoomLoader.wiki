@@ -96,7 +96,7 @@ Returns an array of created Tilemaps.
 #### Example
 ```js
 // Gets an array of created Tilemaps and targets a random one:
-var _tilemaps = data.tilemaps();
+var _tilemaps = data.get_tilemaps();
 var _target = script_execute_ext(choose, _tilemaps);
 ```
 
