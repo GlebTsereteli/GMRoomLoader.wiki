@@ -1,6 +1,6 @@
 # Current
 
-#### ⚠️ Given the current execution order of [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata-or-undefined) method (layer, elements, layer, elements...), loaded instances might not be able to target other loaded layers.
+#### ⚠️ Given the current execution order of [RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)'s main [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-xorigin-yorigin-flags---structroomloaderreturndata) method (layer, elements, layer, elements...), loaded instances might not be able to target other loaded layers.
 * Investigating...
 
 # Fixed
