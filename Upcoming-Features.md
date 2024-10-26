@@ -23,8 +23,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * Loading rooms mirrored/flipped.
 * Loading rooms rotated.
 * Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
-* Verbose `RoomLoaderFlags(flags)` fluent interface constructor to build flags without using bitwise operators.
-* `RoomLoader.room_goto_instant()` - a fake instantaneous (no waiting until the next frame) room changing. YAL's idea.
 
 ## Demo
 * Multiple examples with ImGui controls and info.
