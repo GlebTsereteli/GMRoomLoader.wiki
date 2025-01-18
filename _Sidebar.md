@@ -11,4 +11,5 @@
 * [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ)
 * [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues)
 * [Upcoming Features](https://github.com/glebtsereteli/GMRoomLoader/wiki/Upcoming-Features)
-* [Coming from GMRoomPack](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) (WIP)
+* [Coming From GMRoomPack](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) (WIP)
+* [Projects Using GMRoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/Projects-Using-GMRoomLoader)
