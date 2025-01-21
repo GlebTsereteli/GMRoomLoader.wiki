@@ -8,8 +8,9 @@
 3) You're all set!
 
 ---
-### 📍 Can GMRoomLoader help me with procedural generation?
-No. GMRoomLoader's job is to process and load rooms. Everything else is on you.
+
+📍 Can GMRoomLoader assist with procedural generation?
+No, GMRoomLoader is specifically designed for processing and loading rooms. Procedural generation will need to be handled on your own.
 
 ---
 
