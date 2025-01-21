@@ -468,8 +468,36 @@ screenshot = RoomLoader.take_screenshot(rm_chunk_easy_01, 0.5, 0.5, _flags);
 
 // Draw GUI event. Draw screenshot centered on the screen:
 if (screenshot != undefined) {
-    var _x = (display_get_gui_width() / 2);
-    var _y = (display_get_gui_height() / 2);
+    var _x = display_get_gui_width() / 2;
+    var _y = display_get_gui_height() / 2;
+    draw_sprite(screenshot, 0, _x, _y);
+}
+```
+
+#### 🔶 `.take_screenshot_part(room, left, top, width, height, [xorigin], [yorigin], [scale], [flags])` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm)
+Takes a screenshot of the given room. Assigns the given origin and scale to the created sprite and filters the captured elements by the given flags.
+Returns a Sprite ID.
+
+| Argument | Type | Description |
+| ------------- | ------------- | ------------- |
+| `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to take a screenshot of. |
+| `left` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The x position on the sprite of the top left corner of the area to capture, as a 0-1 percentage. |
+| `top` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The y position on the sprite of the top left corner of the area to capture, as a 0-1 percentage. |
+| `width` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The width of the area to capture, as a 0-1 percentage. |
+| `height` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The height of the area to capture, as a 0-1 percentage. |
+| `[xorigin=ROOMLOADER_DEFAULT_XORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The x origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_XORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_XORIGIN) config macro.
+| `[yorigin=ROOMLOADER_DEFAULT_YORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The y origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_YORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_YORIGIN) config macro.
+| `[scale=1]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The scale to create the sprite at. |
+| `[flags=ROOMLOADER_FLAG.ALL]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_FLAG](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag) | The flags to filter the captured elements by. <br>**[Optional].** Defaults to the [ROOMLOADER_FLAG.ALL](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#:~:text=and%20BACKGROUNDS.-,ALL,-Includes%20CORE%20and) flags.
+#### Example
+```js
+// Create event. Take a screenshot of the top-left quadrant of the rm_chunk_easy_01 room with a Middle Center origin, scale it up by x2, and only capture Instances:
+screenshot = RoomLoader.take_screenshot_part(rm_chunk_easy_01, 0, 0, 0.5, 0.5, 0.5, 0.5, 2, ROOMLOADER_FLAG.INSTANCES);
+
+// Draw GUI event. Draw screenshot centered on the screen:
+if (screenshot != undefined) {
+    var _x = display_get_gui_width() / 2;
+    var _y = display_get_gui_height() / 2;
     draw_sprite(screenshot, 0, _x, _y);
 }
 ```
