@@ -8,6 +8,10 @@
 3) You're all set!
 
 ---
+### 📍 Can GMRoomLoader help me with procedural generation?
+No. GMRoomLoader's job is to process and load rooms. Everything else is on you.
+
+---
 
 ### 📍 I'm loading a room and it appears to work (?), but I can't see some (or all) of the loaded layers/instances. How can I fix that?
 Mind your depth! GMRoomLoader creates room layers at the exact depths assigned in the Room Editor. If the room you're loading other rooms into has a few layers, make sure to manage their depths in a way to be either in front or behind loaded layers, depending on your use case.
