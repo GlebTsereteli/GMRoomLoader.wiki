@@ -42,7 +42,8 @@
         * [.layer_blacklist_reset()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-layer_blacklist_reset---structroomloader)
         * [.layer_blacklist_get()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#example-17)
 * [Taking Screenshots](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-taking-screenshots)
-    * [.take_screenshot(room, [xorigin], [yorigin], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-xorigin-yorigin-flags---idsprite)
+    * [.take_screenshot(room, [xorigin], [yorigin], [scale], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-xorigin-yorigin-flags---idsprite)
+    * take_screenshot_part(room, left, top, width, height, [xorigin], [yorigin], [scale], [flags])
 
 ---
 
@@ -448,7 +449,7 @@ RoomLoader.layer_blacklist_reset();
 > Make sure to keep track of them and delete them using [sprite_delete()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_delete.htm) when they're no longer needed.
 
 #### 🔶 `.take_screenshot(room, [xorigin], [yorigin], [flags])` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm)
-Takes a screenshot of the given room. Assigns the given origin to the created sprite and filters the drawn elements by the given flags.
+Takes a screenshot of the given room. Assigns the given origin and scale to the created sprite and filters the captured elements by the given flags.
 Returns a Sprite ID.
 
 | Argument | Type | Description |
@@ -456,7 +457,7 @@ Returns a Sprite ID.
 | `room` | [Asset.GMRoom](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/Rooms.htm) | The room to take a screenshot of. |
 | `[xorigin=ROOMLOADER_DEFAULT_XORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The x origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_XORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_XORIGIN) config macro.
 | `[yorigin=ROOMLOADER_DEFAULT_YORIGIN]` | [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm#:~:text=of%20the%20following%3A-,Real%20Numbers,-Boolean) | The y origin to load the room at. <br>**[Optional].** Defaults to the [ROOMLOADER_DEFAULT_YORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_YORIGIN) config macro.
-| `[flags=ROOMLOADER_FLAG.ALL]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_FLAG](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag) | The flags to filter the drawn elements by. <br>**[Optional].** Defaults to the [ROOMLOADER_FLAG.ALL](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#:~:text=and%20BACKGROUNDS.-,ALL,-Includes%20CORE%20and) flags.
+| `[flags=ROOMLOADER_FLAG.ALL]` | [Enum](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Constants.htm#:~:text=get%20an%20error.-,Enums,-An%20enum%20is).[ROOMLOADER_FLAG](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#roomloader_flag) | The flags to filter the captured elements by. <br>**[Optional].** Defaults to the [ROOMLOADER_FLAG.ALL](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums#:~:text=and%20BACKGROUNDS.-,ALL,-Includes%20CORE%20and) flags.
 #### Example
 ```js
 // Create event. Take a screenshot of the rm_chunk_easy_01 room with a Middle Center origin,
