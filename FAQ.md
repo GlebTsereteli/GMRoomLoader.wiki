@@ -9,8 +9,8 @@
 
 ---
 
-📍 Can GMRoomLoader assist with procedural generation?
-No, GMRoomLoader is specifically designed for processing and loading rooms. Procedural generation will need to be handled on your own.
+### 📍 Can GMRoomLoader assist with procedural generation?
+No. GMRoomLoader is designed specifically for processing and loading rooms. Procedural generation, along with any custom logic for determining which room to pick and where it should go, will need to be handled on your own.
 
 ---
 
