@@ -43,7 +43,7 @@
         * [.layer_blacklist_get()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#example-17)
 * [Taking Screenshots](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-taking-screenshots)
     * [.take_screenshot(room, [xorigin], [yorigin], [scale], [flags])](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-xorigin-yorigin-scale-flags---idsprite)
-    * take_screenshot_part(room, left, top, width, height, [xorigin], [yorigin], [scale], [flags])
+    * #### 🔶 `.take_screenshot(room, [xorigin], [yorigin], [scale], [flags])` -> [Id.Sprite](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_create_from_surface.htm)
 
 ---
 
