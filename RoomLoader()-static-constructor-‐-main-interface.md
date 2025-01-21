@@ -260,7 +260,7 @@ data = RoomLoader.load(rm_level_cliffs, room_width, room_height, 1, 1, _flags);
 > | Instances | Instance | ✔️ | ✔️ | 
 > | Tilemaps | Tile | ✔️ | ✔️ | 
 > | Sprites | Asset | ✔️ | ✔️ | 
-> | Particle Systems | Asset | ✔️ | ✔️ | 
+> | Particle Systems | Asset | 🚧 | ✔️ | 
 > | Sequences | Asset | ✔️ | ✔️ | 
 > | Backgrounds | Background | ✔️ | ✔️ | 
 > | Filters/Effects | Filter/Effect | ❌ | ✔️ | 
