@@ -30,6 +30,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
     * Procedural generation.
     * UI layouts.
     * Level selection.
+    * Drag'n'drop map.
 
 ## Docs
 * Migrate to [VitePress](https://vitepress.dev/).
