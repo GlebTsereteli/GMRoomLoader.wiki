@@ -6,11 +6,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
-* [RoomLoader.take_screenshot()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-origin-flags---idsprite).
-    * Make all arguments optional.
-    * Scaling.
-* `RoomLoader.take_screenshot_part(left, top, width, height, xpivot = 0, ypivot = 0, flags = none)`.
-* Room Text support, starting 2024.6 Monthly.
 * Option to merge loaded tile layers with existing layers for `RoomLoader.load()`. On a config, default to `false`.
 * `RoomLoader.load_tilemap_into(room, x, y, layer_name, host_layer, host_tilemap)` method for loading tilemaps and merging them into existing Tile layers.
 * Loading rooms over time.
