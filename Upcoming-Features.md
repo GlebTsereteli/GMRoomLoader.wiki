@@ -26,6 +26,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
     * UI layouts.
     * Level selection.
     * Drag'n'drop map.
+    * Endless runner.
 
 ## Docs
 * Migrate to [VitePress](https://vitepress.dev/).
