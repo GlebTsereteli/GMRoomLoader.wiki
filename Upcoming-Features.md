@@ -6,6 +6,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
+* Debug view with initialized rooms display, screenshots and customizable loading.
 * Option to merge loaded tile layers with existing layers for `RoomLoader.load()`. On a config, default to `false`.
 * `RoomLoader.load_tilemap_into(room, x, y, layer_name, host_layer, host_tilemap)` method for loading tilemaps and merging them into existing Tile layers.
 * Loading rooms over time.
