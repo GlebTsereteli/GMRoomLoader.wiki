@@ -9,6 +9,5 @@
     * [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums)
     * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration)
 * [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ)
-* [Known Issues](https://github.com/glebtsereteli/GMRoomLoader/wiki/Known-Issues)
 * [Upcoming Features](https://github.com/glebtsereteli/GMRoomLoader/wiki/Upcoming-Features)
 * [Coming From GMRoomPack](https://github.com/glebtsereteli/GMRoomLoader/wiki/Coming-From-GMRoomPack) (WIP)
