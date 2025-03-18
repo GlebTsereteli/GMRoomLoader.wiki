@@ -2,7 +2,7 @@
 `RoomLoader` is GMRoomLoader's main interface. It handles data [initialization](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-initialization) and [removal](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-removal), [room loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-loading), [layer filtering](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-whitelistblacklist-layer-filtering) and [taking room screenshots](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-taking-screenshots).
 
 > [!Note]
-> `RoomLoader` is a namespace-like "staticon" function with static data and methods inside. It is initialized once right after declaration and does not require any additional initialization. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the `RoomLoader`.
+> `RoomLoader` is a namespace-like "staticon" function with static data and methods inside. It is initialized once right after declaration and does not require any additional initialization. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after `RoomLoader`.
 
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
