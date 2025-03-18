@@ -2,7 +2,7 @@
 `RoomLoader` is GMRoomLoader's main interface. It handles data initialization and removal, room loading, layer filtering and taking room screenshots.
 
 > [!Note]
-> `RoomLoader` is a namespace-like "staticon" function with static data and methods inside. It is initialized once right after declaration and does not require any additional initialization. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the function name.
+> `RoomLoader` is a namespace-like "staticon" function with static data and methods inside. It is initialized once right after declaration and does not require any additional initialization. All methods are to be called as follows: `RoomLoader.action(<arguments>)` - notice the lack of `()` after the `RoomLoader`.
 
 > `RoomLoader` is located in the `RoomLoaderMain` script.
 
