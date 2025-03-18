@@ -349,7 +349,7 @@ RoomLoader.layer_whitelist_add("trees", "rocks");
 ```
 
 #### 🔶 `.layer_whitelist_remove(layer_name, ...)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
-Removes all given layer names for the Whitelist filter.
+Removes all given layer names from the Whitelist filter.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to whitelist. |
@@ -406,7 +406,7 @@ RoomLoader.layer_blacklist_add("trees", "rocks");
 ```
 
 #### 🔶 `.layer_blacklist_remove(layer_name, ...)` -> [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm).[RoomLoader](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface)
-Removes all given layer names for the Blacklist filter.
+Removes all given layer names from the Blacklist filter.
 | Argument | Type | Description |
 | ------------- | ------------- | ------------- |
 | `layer_name` | [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) | The layer name to blacklist. |
