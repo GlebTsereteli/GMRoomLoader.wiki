@@ -26,3 +26,9 @@ It does! [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Lang
 > 1) Room-defined parameters + Variable Definitions (mixed in a single pre-create struct).
 > 2) Create event.
 > 3) Creation Code.
+
+---
+
+### 📍 Can I clean up the room after loading?
+* If you're loading full rooms with [RoomLoader.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-xorigin-yorigin-flags---structroomloaderreturndata), it returns a [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler) instance, which includes a [.cleanup()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler#-cleanup---undefined) method for removing all loaded layers and their elements.
+* If you're loading only instances with [RoomLoader.load_instances_layer()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_layerroom-x-y-layer-xorigin-yorigin---arrayidinstance) or [RoomLoader.load_instances_depth()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-load_instances_depthroom-x-y-depth-xorigin-yorigin---arrayidinstance), those methods returns an array of loaded instance IDs. Loop through the array and call [instance_destroy()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Instances/instance_destroy.htm) on each instance to remove them. 
