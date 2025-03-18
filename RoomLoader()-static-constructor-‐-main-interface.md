@@ -507,11 +507,9 @@ if (screenshot != undefined) {
 # 📚 Concepts
 
 ## 💢 Origin
-All [loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-loading) and [screenshotting](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-xorigin-yorigin-flags---idsprite) methods have `[xorigin]` and `[yorigin]` optional arguments that dictate the origin for the target room.
-
-These values are relative and range from 0 (no offset) to 1 (full width/height). Each can be set to any floating point value between 0 and 1 (inclusive).
-* `xorigin`: 0 is left, 0.5 is center, 1 is right. Defaults to the [ROOMLOADER_DEFAULT_XORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_XORIGIN) config macro.
-* `yorigin`: 0 is top, 0.5 is center, 1 is bottom. Defaults to the [ROOMLOADER_DEFAULT_YORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_YORIGIN) config macro.
+All [loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-loading) and [screenshotting](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-take_screenshotroom-xorigin-yorigin-flags---idsprite) methods have `[xorigin]` and `[yorigin]` optional arguments that define the origin point for the target room. These parameters are relative, ranging from 0 (no offset) to 1 (full width/height). Any floating-point value between 0 and 1 (inclusive) is valid.
+* `xorigin`: Determines the horizontal origin. 0 aligns to the left, 0.5 to the center, and 1 to the right. Defaults to the [ROOMLOADER_DEFAULT_XORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_XORIGIN) config macro.
+* `yorigin`: Determines the vertical origin. 0 aligns to the top, 0.5 to the center, and 1 to the bottom. Defaults to the [ROOMLOADER_DEFAULT_YORIGIN](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration#:~:text=ROOMLOADER_DEFAULT_YORIGIN) config macro.
 
 ### Examples
 ```js
