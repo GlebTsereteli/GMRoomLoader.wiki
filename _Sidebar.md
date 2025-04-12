@@ -6,7 +6,7 @@
         * [Methods](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-methods)
         * [Concepts](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-concepts)
     * [RoomLoaderReturnData](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoaderReturnData()-constructor-%E2%80%90-returned-data-handler)
-    * [Flags](https://github.com/glebtsereteli/GMRoomLoader/wiki/Flags)
+    * [Enums](https://github.com/glebtsereteli/GMRoomLoader/wiki/Enums)
     * [Configuration](https://github.com/glebtsereteli/GMRoomLoader/wiki/Configuration)
 * [FAQ](https://github.com/glebtsereteli/GMRoomLoader/wiki/FAQ)
 * [Upcoming Features](https://github.com/glebtsereteli/GMRoomLoader/wiki/Upcoming-Features)
