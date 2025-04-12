@@ -1,5 +1,5 @@
 ## `ROOMLOADER_FLAG`
-The `ROOMLOADER_FLAG` enum holds bitwise flags used for filtering room elements when [.load()](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-originroomloader_default_origin-flagsroomloader_default_flags---structroomloaderreturndata)ing rooms. These can be used individually or combined together using the bitwise OR operator.
+The `ROOMLOADER_FLAG` enum holds bitwise flags used for filtering room elements when [loading](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#-loadroom-x-y-xorigin-yorigin-flags---structroomloaderreturndata) or [screenshotting](https://github.com/glebtsereteli/GMRoomLoader/wiki/RoomLoader()-static-constructor-%E2%80%90-main-interface#%E2%84%B9%EF%B8%8F-taking-screenshots) rooms. These can be used individually or combined together using the bitwise OR operator.
 
 ### Members
 | Name  | Description |
