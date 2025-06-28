@@ -19,6 +19,10 @@ Mind your depth! GMRoomLoader creates room layers at the exact depths assigned i
 
 ---
 
+### 📍 How does GMRoomLoader actually load rooms if GameMaker can only have a single room loaded at a time? Does the library get around that somehow?
+GameMaker can indeed only have a single room loaded at a time. GMRoomLoader doesn't change that. When we say "load a room", what we really mean is "recreate a room". GMRoomLoader does this by taking the data from [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm), processing it for optimized loading, and using it to recreate the room's layers and their respective elements.
+---
+
 ### 📍 My rooms have instances with Variable Definitions and Creation Code. Does GMRoomLoader support those?
 It does! [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm) provides both as scripts for GMRoomLoader to use. 
 > [!Note]
