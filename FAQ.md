@@ -14,8 +14,8 @@ No. GMRoomLoader is designed specifically for loading rooms. Procedural generati
 
 ---
 
-### 📍 How does GMRoomLoader actually load rooms if GameMaker can only have a single room loaded at a time? Does the library get around that somehow
-GameMaker can indeed only have a single room loaded at a time. GMRoomLoader doesn't change that. When we say "load a room", what we really mean is "recreate a room". GMRoomLoader does this by taking the data from [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm), processing it for optimized loading, and using it to recreate the room's layers and their respective elements.
+### 📍 How does GMRoomLoader actually "load rooms" if GameMaker can only have a single room active at a time? Does the library get around that somehow
+GameMaker can indeed only have a single room active at a time. GMRoomLoader doesn't change that. When we say "load a room", what we really mean is "recreate a room". GMRoomLoader does this by taking the data from [room_get_info()](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Rooms/room_get_info.htm), processing it for optimized loading, and using it to recreate the room's layers and their respective elements.
 
 ---
 
