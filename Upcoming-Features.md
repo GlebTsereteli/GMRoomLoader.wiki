@@ -18,7 +18,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 * In-layer Filters/Effects support.
 * Loading rooms mirrored/flipped.
 * Loading rooms rotated.
-* Cache room data on disk to avoid initialization on every startup. Compare hashes, only re-initialize data if room contents have changed since last cache.
 
 ## Demo
 * Multiple examples with ImGui controls and info.
