@@ -6,14 +6,15 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 # Features
 
 ## Library
+* Config to disable ReturnData.
 * Debug view with initialized rooms display, screenshots and customizable loading.
 * Option to merge loaded layers with existing layers for `RoomLoader.load()`. On a config, default to `false`.
 * `RoomLoader.load_instances_ext(room, x, y, xscale = 1, yscale = 1, angle = 0)`.
 * Loading rooms over time.
     * `RoomLoader.load_over_time()` - spread layer loading across multiple frames.
     * Instances.
-        * `RoomLoader.load_instances_<layer/depth>_overnframes()`.
-        * `RoomLoader.load_instances_<layer/depth>_nperframe()`.
+        * `RoomLoader.load_instances_overnframes()`.
+        * `RoomLoader.load_instances_nperframe()`.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
 * Loading rooms mirrored/flipped.
