@@ -7,8 +7,6 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 ## Library
 * Debug view with initialized rooms display, screenshots and customizable loading.
-* Option to merge loaded layers with existing layers for `RoomLoader.load()`. On a config, default to `false`.
-* `RoomLoader.load_instances_ext(room, x, y, xscale = 1, yscale = 1, angle = 0)`.
 * Loading rooms over time.
     * `RoomLoader.load_over_time()` - spread layer loading across multiple frames.
     * Instances.
