@@ -7,11 +7,10 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 ## Library
 * Debug view with initialized rooms display, screenshots and customizable loading.
-* Loading rooms over time.
+* Loading over time.
     * `RoomLoader.load_over_time()` - spread layer loading across multiple frames.
-    * Instances.
-        * `RoomLoader.load_instances_overnframes()`.
-        * `RoomLoader.load_instances_nperframe()`.
+    * `RoomLoader.load_instances_overnframes()`.
+    * `RoomLoader.load_instances_nperframe()`.
 * Filter/Effect layers support.
 * In-layer Filters/Effects support.
 * Loading rooms mirrored/flipped.
