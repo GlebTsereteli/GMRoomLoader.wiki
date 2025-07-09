@@ -7,7 +7,7 @@ If you have a feature you'd like to suggest, please open a [New Issue](https://g
 
 ## Library
 * Debug view with initialized rooms display, screenshots and customizable loading.
-* `RoomLoader.load_tilemap(room, layer_name, x, y, mirror = false, flip = false, angle = 0, xorigin = def, yorigin = def)`.
+* `RoomLoader.load_tilemap(room, layer_name, x, y, mirror, flip, angle, xorigin, yorigin)`.
 * Loading over time.
     * `RoomLoader.load_over_time()` - spread layer loading across multiple frames.
     * `RoomLoader.load_instances_overnframes()`.
